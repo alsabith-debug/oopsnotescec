@@ -35,10 +35,12 @@ footer{text-align:center;padding:30px;color:var(--mf);border-top:2px solid var(-
 @media(max-width:600px){.card{padding:6px 16px 14px;box-shadow:4px 4px 0 var(--bd)}header:before,header:after{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 
-.trap{background:#fff5e5;border-left:4px solid #d97706;padding:12px}details{border:1px solid var(--bd);padding:12px;border-radius:10px;margin:12px 0}summary{cursor:pointer;font-weight:700}.tools{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.tools input{padding:10px;border:1px solid #64748b;border-radius:8px;flex:1;min-width:140px}.toc{columns:2}.toc a{color:var(--fg)}.done{font-size:14px;color:var(--mf);display:block;margin:12px 0}.copy{float:right;font-size:12px;cursor:pointer}section{scroll-margin-top:120px}@media(max-width:600px){.toc{columns:1}}@media print{nav,.tools,.copy,.done,.tiles,.toc{display:none!important}.pane{display:block!important}.card{box-shadow:none;break-inside:auto}body{background:white}pre{white-space:pre-wrap;color:black;background:#eee;box-shadow:none}}</style><noscript><style>.pane{display:block!important}</style></noscript></head><body>
-<header><div class="wrap"><h1>OOP in Java</h1><p class="sub">KTU PBCST304 exam notes with definitions, programs, examples and important questions for all four modules. Pick a module to start.</p><div class="tiles"><a class="tile" href="#m1" style="--c:#8B5CF6"><b>Module 1</b><span>Java and OOP basics</span></a><a class="tile" href="#m2" style="--c:#F472B6"><b>Module 2</b><span>Core OOP in Java</span></a><a class="tile" href="#m3" style="--c:#FBBF24"><b>Module 3</b><span>Packages, exceptions, patterns</span></a><a class="tile" href="#m4" style="--c:#34D399"><b>Module 4</b><span>Swing and JDBC</span></a></div></div></header>
-<nav><div class="wrap"><button class="pill" data-p="m1" style="--c:#8B5CF6">Module 1</button><button class="pill" data-p="m2" style="--c:#F472B6">Module 2</button><button class="pill" data-p="m3" style="--c:#FBBF24">Module 3</button><button class="pill" data-p="m4" style="--c:#34D399">Module 4</button></div></nav><div class="wrap tools"><input aria-label="Search topics" id="search" placeholder="Search topics in current module" type="search"/><button class="pill" onclick="window.print()">Print notes</button><span aria-live="polite" id="progress"></span></div>
-<div class="wrap"><main class="pane" id="m1"><div class="mh" style="background:#8B5CF6"><h2>Module 1: Java and OOP basics</h2></div><details class="tocbox"><summary>Topic index</summary><ol class="toc"><li><a href="#m1-topic-1">1. What Java is and how it runs</a></li><li><a href="#m1-topic-2">2. Structure of a simple Java program</a></li><li><a href="#m1-topic-3">3. Java environment and runtime</a></li><li><a href="#m1-topic-4">4. Data types, wrappers, casting, autoboxing</a></li><li><a href="#m1-topic-5">5. Arrays</a></li><li><a href="#m1-topic-6">6. Strings</a></li><li><a href="#m1-topic-7">7. Vector class</a></li><li><a href="#m1-topic-8">8. Operators and precedence</a></li><li><a href="#m1-topic-9">9. Control statements</a></li><li><a href="#m1-topic-10">10. Functions (methods)</a></li><li><a href="#m1-topic-11">11. Command-line arguments and varargs</a></li><li><a href="#m1-topic-12">12. Classes and objects (intro)</a></li><li><a href="#m1-topic-13">13. Abstract classes (intro)</a></li><li><a href="#m1-topic-14">14. Interfaces (intro)</a></li><li><a href="#m1-topic-15">15. The four pillars of OOP</a></li><li><a href="#m1-topic-16">16. Procedural vs object-oriented</a></li><li><a href="#m1-topic-17">17. Microservices</a></li><li><a href="#m1-topic-18">18. Reading input with Scanner</a></li><li><a href="#m1-topic-19">19. Lexical issues of Java</a></li><li><a href="#m1-topic-20">20. Module 1 two-mark answer bank</a></li><li><a href="#m1-topic-21">Java execution — from source to output</a></li><li><a href="#m1-topic-22">Primitive values, scope and conversions</a></li><li><a href="#m1-topic-23">Arrays — traversal and matrix processing</a></li><li><a href="#m1-topic-24">Strings and Vector — trace the state</a></li><li><a href="#m1-topic-25">Operators and control flow — worked trace</a></li><li><a href="#m1-topic-26">Methods, arguments and OOP design</a></li><li><a href="#m1-topic-27">21. Programs to practise on paper</a></li></ol></details><section class="card" id="m1-topic-1"><h3 class="ct"><span class="dot" style="background:#8B5CF6"></span>1. What Java is and how it runs</h3><p><strong>Platform independence.</strong> <code>javac</code> compiles source code (<code>.java</code>) into <strong>bytecode</strong> (<code>.class</code>). Bytecode is the same on every machine. Each platform has its own <strong>JVM</strong> that converts bytecode into native instructions. So one <code>.class</code> file runs anywhere there is a JVM: <strong>"Write Once, Run Anywhere"</strong>.</p>
+.trap{background:#fff5e5;border-left:4px solid #d97706;padding:12px}details{border:1px solid var(--bd);padding:12px;border-radius:10px;margin:12px 0}summary{cursor:pointer;font-weight:700}.tools{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.tools input{padding:10px;border:1px solid #64748b;border-radius:8px;flex:1;min-width:140px}.toc{columns:2}.toc a{color:var(--fg)}.done{font-size:14px;color:var(--mf);display:block;margin:12px 0}.copy{float:right;font-size:12px;cursor:pointer}[id]{scroll-margin-top:120px}@media(max-width:600px){[id]{scroll-margin-top:175px}}.study-group{font-size:1.65rem;margin:36px 0 14px}.toc>li{break-inside:avoid;padding-bottom:8px}.revision{border-left:6px solid var(--ac)}.study-guide a,.revision a{color:var(--fg);text-underline-offset:3px}@media(max-width:600px){.toc{columns:1}}@media print{nav,.tools,.copy,.done,.tiles,.toc{display:none!important}.pane{display:block!important}.card{box-shadow:none;break-inside:auto}body{background:white}.pane section[hidden]{display:block!important}pre{white-space:pre-wrap;color:black;background:#eee;box-shadow:none}}</style><noscript><style>.pane{display:block!important}</style></noscript></head><body>
+<header><div class="wrap"><h1>OOP in Java</h1><p class="sub">KTU 2024 scheme · PBCST304. Study by topic, practise Java programs and review each module in one minute.</p><div class="tiles"><a class="tile" href="#m1" style="--c:#8B5CF6"><b>Module 1</b><span>Java and OOP basics</span></a><a class="tile" href="#m2" style="--c:#F472B6"><b>Module 2</b><span>Core OOP in Java</span></a><a class="tile" href="#m3" style="--c:#FBBF24"><b>Module 3</b><span>Packages, exceptions, patterns</span></a><a class="tile" href="#m4" style="--c:#34D399"><b>Module 4</b><span>Swing and JDBC</span></a></div><p><a href="#revision">Go to all-module quick revision</a></p></div></header>
+<nav><div class="wrap"><button class="pill" data-p="m1" style="--c:#8B5CF6">Module 1</button><button class="pill" data-p="m2" style="--c:#F472B6">Module 2</button><button class="pill" data-p="m3" style="--c:#FBBF24">Module 3</button><button class="pill" data-p="m4" style="--c:#34D399">Module 4</button><button class="pill" data-p="revision" style="--c:#FBBF24">Quick revision</button></div></nav><div class="wrap tools"><input aria-label="Search topics" id="search" placeholder="Search topics in current module" type="search"/><button class="pill" onclick="window.print()">Print notes</button><span aria-live="polite" id="progress"></span></div>
+<div class="wrap"><main class="pane" id="m1"><div class="mh" style="background:#8B5CF6"><h2>Module 1: Java and OOP basics</h2></div><div class="card study-guide"><p><strong>Exam focus.</strong> Draw the Java execution flow, trace an expression and write a short array or string program with its output.</p><p><a href="#m1-group-5">Exam practice</a> · <a href="#m1-revision">Last one-minute revision</a> · <a href="#revision">All-module revision</a></p></div><details class="tocbox"><summary>Topic index</summary><ul class="toc"><li><a href="#m1-group-1">Java execution and syntax</a><ul><li><a href="#m1-topic-1">What Java is and how it runs</a></li><li><a href="#m1-topic-2">Structure of a simple Java program</a></li><li><a href="#m1-topic-3">Java environment and runtime</a></li><li><a href="#m1-topic-21">Java execution — from source to output</a></li><li><a href="#m1-topic-19">Lexical issues of Java</a></li></ul></li><li><a href="#m1-group-2">Values, collections and control flow</a><ul><li><a href="#m1-topic-4">Data types, wrappers, casting, autoboxing</a></li><li><a href="#m1-topic-5">Arrays</a></li><li><a href="#m1-topic-6">Strings</a></li><li><a href="#m1-topic-7">Vector class</a></li><li><a href="#m1-topic-8">Operators and precedence</a></li><li><a href="#m1-topic-9">Control statements</a></li><li><a href="#m1-topic-22">Primitive values, scope and conversions</a></li><li><a href="#m1-topic-23">Arrays — traversal and matrix processing</a></li><li><a href="#m1-topic-24">Strings and Vector — trace the state</a></li><li><a href="#m1-topic-25">Operators and control flow — worked trace</a></li></ul></li><li><a href="#m1-group-3">Methods, input and arguments</a><ul><li><a href="#m1-topic-10">Functions (methods)</a></li><li><a href="#m1-topic-11">Command-line arguments and varargs</a></li><li><a href="#m1-topic-18">Reading input with Scanner</a></li><li><a href="#m1-topic-26">Methods, arguments and OOP design</a></li></ul></li><li><a href="#m1-group-4">OOP foundations</a><ul><li><a href="#m1-topic-12">Classes and objects (intro)</a></li><li><a href="#m1-topic-13">Abstract classes (intro)</a></li><li><a href="#m1-topic-14">Interfaces (intro)</a></li><li><a href="#m1-topic-15">The four pillars of OOP</a></li><li><a href="#m1-topic-16">Procedural vs object-oriented</a></li><li><a href="#m1-topic-17">Microservices</a></li></ul></li><li><a href="#m1-group-5">Exam practice</a><ul><li><a href="#m1-topic-20">Module 1 two-mark answer bank</a></li><li><a href="#m1-topic-27">Programs to practise on paper</a></li></ul></li></ul></details>
+<h3 class="study-group" id="m1-group-1">Java execution and syntax</h3>
+<section class="card" id="m1-topic-1"><h4 class="ct"><span class="dot" style="background:#8B5CF6"></span>What Java is and how it runs</h4><p><strong>Platform independence.</strong> <code>javac</code> compiles source code (<code>.java</code>) into <strong>bytecode</strong> (<code>.class</code>). Bytecode is the same on every machine. Each platform has its own <strong>JVM</strong> that converts bytecode into native instructions. So one <code>.class</code> file runs anywhere there is a JVM: <strong>"Write Once, Run Anywhere"</strong>.</p>
 <pre><code>Hello.java --javac--&gt; Hello.class (bytecode) --JVM--&gt; native code on Windows / Linux / Mac
 </code></pre>
 <p><strong>JDK, JRE, JVM (nested boxes)</strong></p>
@@ -103,7 +105,7 @@ footer{text-align:center;padding:30px;color:var(--mf);border-top:2px solid var(-
 <p><em>Is Java purely object-oriented?</em> No, because of the primitive types (<code>int</code>, <code>char</code>, and so on).</p>
 <p><em>Why is Java secure?</em> Java uses managed references, bytecode verification and runtime checks; a JVM alone is not a security sandbox.</p>
 <p><em>Why is Java robust?</em> Strong type checking, exception handling, automatic garbage collection, no explicit pointer arithmetic.</p><label class="done"><input data-done="m1-topic-1" type="checkbox"/> Mark as mastered</label></section>
-<section class="card" id="m1-topic-2"><h3 class="ct"><span class="dot" style="background:#F472B6"></span>2. Structure of a simple Java program</h3><pre><code class="language-java">// 1. Documentation comments
+<section class="card" id="m1-topic-2"><h4 class="ct"><span class="dot" style="background:#F472B6"></span>Structure of a simple Java program</h4><pre><code class="language-java">// 1. Documentation comments
 // 2. package statement (optional)
 // 3. import statements (optional)
 import java.util.*;
@@ -154,7 +156,7 @@ public class Hello {                                  // 4. class definition
 </tr>
 </tbody>
 </table><label class="done"><input data-done="m1-topic-2" type="checkbox"/> Mark as mastered</label></section>
-<section class="card" id="m1-topic-3"><h3 class="ct"><span class="dot" style="background:#FBBF24"></span>3. Java environment and runtime</h3><p><strong>Command line (JDK tools)</strong></p>
+<section class="card" id="m1-topic-3"><h4 class="ct"><span class="dot" style="background:#FBBF24"></span>Java environment and runtime</h4><p><strong>Command line (JDK tools)</strong></p>
 <pre><code>javac Hello.java      // compile: produces Hello.class
 java Hello            // run (no .class extension)
 </code></pre>
@@ -203,7 +205,20 @@ java Hello            // run (no .class extension)
 </tr>
 </tbody>
 </table><label class="done"><input data-done="m1-topic-3" type="checkbox"/> Mark as mastered</label></section>
-<section class="card" id="m1-topic-4"><h3 class="ct"><span class="dot" style="background:#34D399"></span>4. Data types, wrappers, casting, autoboxing</h3><table>
+<section class="card" id="m1-topic-21"><h4 class="ct"><span class="dot" style="background:#8B5CF6"></span>Java execution — from source to output</h4><p><strong>Concept:</strong> The JDK supplies development tools; the JVM executes class files; the runtime includes libraries needed by the program.</p><p><strong>How it works:</strong> The compiler checks types, then the class loader loads bytecode. Linking verifies and prepares classes; initialization executes static initializers. The interpreter and JIT execute instructions.</p><h4>Worked example</h4><pre><code class="language-java">class Hello {
+ public static void main(String[] args) {
+  System.out.println("Hello");
+ }
+}</code></pre><h4>Expected result</h4><pre><code>Hello</code></pre><p><strong>Explanation:</strong> Save as Hello.java, run javac Hello.java, then java Hello. A class file is not a native executable.</p><p class="trap"><strong>Common mistake:</strong> The JVM implementation is platform-specific; bytecode is portable only with a compatible runtime and dependencies.</p><label class="done"><input data-done="m1-topic-21" type="checkbox"/> Mark as mastered</label></section>
+<section class="card" id="m1-topic-19"><h4 class="ct"><span class="dot" style="background:#FBBF24"></span>Lexical issues of Java</h4><p>The building blocks of a Java program: <strong>whitespace, identifiers, literals, comments, separators and keywords</strong>.</p>
+<ul>
+<li><em>Identifiers:</em> names for classes, methods, variables. They may contain letters, digits, <code>_</code> and <code>$</code>, cannot start with a digit, and cannot be a keyword. Java is case-sensitive.</li>
+<li><em>Comments:</em> <code>//</code> single-line, <code>/* */</code> multi-line, <code>/** */</code> documentation.</li>
+<li><em>Separators:</em> <code>; , ( ) { } [ ] .</code></li>
+<li><em>Keywords:</em> reserved words such as <code>class</code>, <code>public</code>, <code>static</code>, <code>final</code>.</li>
+</ul><label class="done"><input data-done="m1-topic-19" type="checkbox"/> Mark as mastered</label></section>
+<h3 class="study-group" id="m1-group-2">Values, collections and control flow</h3>
+<section class="card" id="m1-topic-4"><h4 class="ct"><span class="dot" style="background:#34D399"></span>Data types, wrappers, casting, autoboxing</h4><table>
 <thead>
 <tr>
 <th>Type</th>
@@ -266,7 +281,7 @@ int y = (int) x;           // narrowing: explicit, gives 9 (decimal part cut off
 <pre><code class="language-java">Integer a = 5;     // autoboxing: int -&gt; Integer
 int b = a;         // unboxing:   Integer -&gt; int
 </code></pre><label class="done"><input data-done="m1-topic-4" type="checkbox"/> Mark as mastered</label></section>
-<section class="card" id="m1-topic-5"><h3 class="ct"><span class="dot" style="background:#8B5CF6"></span>5. Arrays</h3><p>A fixed-size collection of same-type elements, indexed from 0.</p>
+<section class="card" id="m1-topic-5"><h4 class="ct"><span class="dot" style="background:#8B5CF6"></span>Arrays</h4><p>A fixed-size collection of same-type elements, indexed from 0.</p>
 <pre><code class="language-java">int[] marks = new int[3];            // {0,0,0}
 int[] ages = {18, 19, 20};
 System.out.println(ages.length);     // 3 (field, no brackets)
@@ -276,7 +291,7 @@ System.out.println(m[1][0]);         // 3
 for (int[] row : m)
     for (int v : row) System.out.print(v + " ");
 </code></pre><label class="done"><input data-done="m1-topic-5" type="checkbox"/> Mark as mastered</label></section>
-<section class="card" id="m1-topic-6"><h3 class="ct"><span class="dot" style="background:#F472B6"></span>6. Strings</h3><p>A <code>String</code> is an <strong>immutable</strong> object. Operations return a new string.</p>
+<section class="card" id="m1-topic-6"><h4 class="ct"><span class="dot" style="background:#F472B6"></span>Strings</h4><p>A <code>String</code> is an <strong>immutable</strong> object. Operations return a new string.</p>
 <pre><code class="language-java">String s = "Hello";
 s.length();          // 5
 s.charAt(1);         // 'e'
@@ -305,7 +320,7 @@ sb.replace(0, 1, "X");
 for (int i = s.length() - 1; i &gt;= 0; i--) rev += s.charAt(i);
 System.out.println(s.equals(rev) ? "Palindrome" : "Not palindrome");
 </code></pre><label class="done"><input data-done="m1-topic-6" type="checkbox"/> Mark as mastered</label></section>
-<section class="card" id="m1-topic-7"><h3 class="ct"><span class="dot" style="background:#FBBF24"></span>7. Vector class</h3><p>A <strong>Vector</strong> (<code>java.util</code>) is a dynamic array: it grows automatically (default capacity 10, doubles when full). It is synchronized.</p>
+<section class="card" id="m1-topic-7"><h4 class="ct"><span class="dot" style="background:#FBBF24"></span>Vector class</h4><p>A <strong>Vector</strong> (<code>java.util</code>) is a dynamic array: it grows automatically (default capacity 10, doubles when full). It is synchronized.</p>
 <pre><code class="language-java">import java.util.*;
 Vector&lt;Integer&gt; v = new Vector&lt;&gt;();
 v.add(10);                 // add at end
@@ -345,8 +360,8 @@ v.clear();
 </tr>
 </tbody>
 </table>
-<p><em>Related (asked in the past-paper list):</em> <code>ArrayList</code> is like <code>Vector</code> but not synchronized, so it is faster. <code>List</code> interface methods: <code>add()</code>, <code>get()</code>, <code>remove()</code>, <code>size()</code>, <code>set()</code>.</p><label class="done"><input data-done="m1-topic-7" type="checkbox"/> Mark as mastered</label></section>
-<section class="card" id="m1-topic-8"><h3 class="ct"><span class="dot" style="background:#34D399"></span>8. Operators and precedence</h3><table>
+<p><em>Related practice topic:</em> <code>ArrayList</code> is a resizable list like <code>Vector</code> and does not synchronize its methods. <code>List</code> interface methods: <code>add()</code>, <code>get()</code>, <code>remove()</code>, <code>size()</code>, <code>set()</code>.</p><label class="done"><input data-done="m1-topic-7" type="checkbox"/> Mark as mastered</label></section>
+<section class="card" id="m1-topic-8"><h4 class="ct"><span class="dot" style="background:#34D399"></span>Operators and precedence</h4><table>
 <thead>
 <tr>
 <th>Type</th>
@@ -464,7 +479,7 @@ v.clear();
 </tbody>
 </table>
 <p>Example: <code>int r = 2 + 3 * 4;</code> gives 14, because <code>*</code> binds tighter than <code>+</code>.</p><label class="done"><input data-done="m1-topic-8" type="checkbox"/> Mark as mastered</label></section>
-<section class="card" id="m1-topic-9"><h3 class="ct"><span class="dot" style="background:#8B5CF6"></span>9. Control statements</h3><ul>
+<section class="card" id="m1-topic-9"><h4 class="ct"><span class="dot" style="background:#8B5CF6"></span>Control statements</h4><ul>
 <li><strong>Selection:</strong> <code>if</code>, <code>if-else</code>, <code>switch</code></li>
 <li><strong>Iteration:</strong> <code>for</code>, <code>while</code>, <code>do-while</code>, enhanced <code>for (int x : arr)</code></li>
 <li><strong>Jump:</strong> <code>break</code>, <code>continue</code>, <code>return</code></li>
@@ -492,7 +507,41 @@ for (int i = 1; i &lt;= 3; i++) {
 while (n &gt; 0) { rev = rev * 10 + n % 10; n = n / 10; }
 System.out.println(rev);   // 4321
 </code></pre><label class="done"><input data-done="m1-topic-9" type="checkbox"/> Mark as mastered</label></section>
-<section class="card" id="m1-topic-10"><h3 class="ct"><span class="dot" style="background:#F472B6"></span>10. Functions (methods)</h3><p>A <strong>method</strong> is a named block of code that performs a task and can be reused.</p>
+<section class="card" id="m1-topic-22"><h4 class="ct"><span class="dot" style="background:#8B5CF6"></span>Primitive values, scope and conversions</h4><p><strong>Concept:</strong> A primitive stores a value; a reference variable stores a reference to an object.</p><p><strong>How it works:</strong> Fields receive default values; local variables must be definitely assigned. Widening is usually automatic but may lose precision; narrowing needs a cast and can overflow.</p><h4>Worked example</h4><pre><code class="language-java">int a = 7;
+System.out.println(a / 2);
+System.out.println((double)a / 2);
+System.out.println((byte)130);
+Integer boxed = a;
+int unboxed = boxed;</code></pre><h4>Expected result</h4><pre><code>3
+3.5
+-126</code></pre><p><strong>Explanation:</strong> Integer division truncates toward zero. A byte holds -128 to 127; narrowing retains the low eight bits.</p><p class="trap"><strong>Common mistake:</strong> Unboxing null throws NullPointerException; boolean cannot be cast to int.</p><label class="done"><input data-done="m1-topic-22" type="checkbox"/> Mark as mastered</label></section>
+<section class="card" id="m1-topic-23"><h4 class="ct"><span class="dot" style="background:#8B5CF6"></span>Arrays — traversal and matrix processing</h4><p><strong>Concept:</strong> An array has fixed length and zero-based indices. A two-dimensional array is an array of arrays.</p><p><strong>How it works:</strong> Use length to bound loops; each row may have a different length.</p><h4>Worked example</h4><pre><code class="language-java">int[][] a = {{1,2},{3,4,5}};
+int sum = 0;
+for (int i=0; i&lt;a.length; i++)
+ for (int j=0; j&lt;a[i].length; j++)
+  sum += a[i][j];
+System.out.println(sum);</code></pre><h4>Expected result</h4><pre><code>15</code></pre><p><strong>Explanation:</strong> The outer loop selects a row; the inner loop visits each element.</p><p class="trap"><strong>Common mistake:</strong> Index equal to length is invalid; arrays are objects, not resizable containers.</p><label class="done"><input data-done="m1-topic-23" type="checkbox"/> Mark as mastered</label></section>
+<section class="card" id="m1-topic-24"><h4 class="ct"><span class="dot" style="background:#8B5CF6"></span>Strings and Vector — trace the state</h4><p><strong>Concept:</strong> String is immutable; Vector is a resizable indexed collection.</p><p><strong>How it works:</strong> A string operation returns a result rather than changing the original. Vector size counts elements, capacity counts available storage.</p><h4>Worked example</h4><pre><code class="language-java">String a = "java";
+a.toUpperCase();
+System.out.println(a);
+a = a.toUpperCase();
+System.out.println(a);
+java.util.Vector&lt;Integer&gt; v = new java.util.Vector&lt;&gt;();
+v.add(10); v.add(20); v.add(1,15);
+v.remove(Integer.valueOf(20));
+System.out.println(v);</code></pre><h4>Expected result</h4><pre><code>java
+JAVA
+[10, 15]</code></pre><p><strong>Explanation:</strong> remove(Integer.valueOf(20)) removes the value, not index 20.</p><p class="trap"><strong>Common mistake:</strong> String equality uses equals; Vector synchronization does not make every compound operation atomic.</p><label class="done"><input data-done="m1-topic-24" type="checkbox"/> Mark as mastered</label></section>
+<section class="card" id="m1-topic-25"><h4 class="ct"><span class="dot" style="background:#8B5CF6"></span>Operators and control flow — worked trace</h4><p><strong>Concept:</strong> Operators compute values; control statements choose or repeat actions.</p><p><strong>How it works:</strong> Precedence determines grouping; short-circuit operators may skip evaluation. Prefix increments before yielding a value; postfix yields the old value.</p><h4>Worked example</h4><pre><code class="language-java">int x=3;
+System.out.println(x++ + ++x);
+for(int i=1;i&lt;=5;i++){
+ if(i==2) continue;
+ if(i==4) break;
+ System.out.print(i+" ");
+}</code></pre><h4>Expected result</h4><pre><code>8
+1 3</code></pre><p><strong>Explanation:</strong> x++ yields 3 and sets x to 4; ++x yields 5. Continue skips 2; break stops at 4.</p><p class="trap"><strong>Common mistake:</strong> Use parentheses for clarity; assignment = is not equality ==.</p><label class="done"><input data-done="m1-topic-25" type="checkbox"/> Mark as mastered</label></section>
+<h3 class="study-group" id="m1-group-3">Methods, input and arguments</h3>
+<section class="card" id="m1-topic-10"><h4 class="ct"><span class="dot" style="background:#F472B6"></span>Functions (methods)</h4><p>A <strong>method</strong> is a named block of code that performs a task and can be reused.</p>
 <pre><code class="language-java">returnType methodName(parameterList) {
     // body
     return value;           // omit when returnType is void
@@ -506,7 +555,7 @@ System.out.println(rev);   // 4321
 <li>Java uses <strong>pass-by-value</strong>: a copy of each argument is passed.</li>
 <li><code>void</code> methods return nothing.</li>
 </ul><label class="done"><input data-done="m1-topic-10" type="checkbox"/> Mark as mastered</label></section>
-<section class="card" id="m1-topic-11"><h3 class="ct"><span class="dot" style="background:#FBBF24"></span>11. Command-line arguments and varargs</h3><p><strong>Command-line arguments</strong> arrive in <code>args</code> as strings:</p>
+<section class="card" id="m1-topic-11"><h4 class="ct"><span class="dot" style="background:#FBBF24"></span>Command-line arguments and varargs</h4><p><strong>Command-line arguments</strong> arrive in <code>args</code> as strings:</p>
 <pre><code class="language-java">// java Add 5 7
 int sum = Integer.parseInt(args[0]) + Integer.parseInt(args[1]);
 System.out.println(sum);   // 12
@@ -519,7 +568,25 @@ System.out.println(sum);   // 12
 }
 // sum(1,2,3) returns 6
 </code></pre><label class="done"><input data-done="m1-topic-11" type="checkbox"/> Mark as mastered</label></section>
-<section class="card" id="m1-topic-12"><h3 class="ct"><span class="dot" style="background:#34D399"></span>12. Classes and objects (intro)</h3><p>A <strong>class</strong> is a blueprint; an <strong>object</strong> is an instance of it with its own data.</p>
+<section class="card" id="m1-topic-18"><h4 class="ct"><span class="dot" style="background:#F472B6"></span>Reading input with Scanner</h4><p>Used in many program questions that "accept N integers through the console".</p>
+<pre><code class="language-java">import java.util.Scanner;
+Scanner sc = new Scanner(System.in);
+int n = sc.nextInt();
+String name = sc.next();
+double d = sc.nextDouble();
+</code></pre><label class="done"><input data-done="m1-topic-18" type="checkbox"/> Mark as mastered</label></section>
+<section class="card" id="m1-topic-26"><h4 class="ct"><span class="dot" style="background:#8B5CF6"></span>Methods, arguments and OOP design</h4><p><strong>Concept:</strong> A method separates a reusable operation from its caller. A class combines state and behavior; abstraction exposes a useful contract.</p><p><strong>How it works:</strong> Parameters are declarations; arguments are actual values. Varargs accepts zero or more values. Microservices separate independently deployable business capabilities, unlike ordinary classes within one process.</p><h4>Worked example</h4><pre><code class="language-java">class Demo {
+ static int sum(int... values){
+  int total=0;
+  for(int v:values) total+=v;
+  return total;
+ }
+ public static void main(String[] args){
+  System.out.println(sum(2,3,4));
+ }
+}</code></pre><h4>Expected result</h4><pre><code>9</code></pre><p><strong>Explanation:</strong> The compiler packages the arguments into an array. A return transfers the result to the caller.</p><p class="trap"><strong>Common mistake:</strong> Only one varargs parameter is allowed and it must be last.</p><label class="done"><input data-done="m1-topic-26" type="checkbox"/> Mark as mastered</label></section>
+<h3 class="study-group" id="m1-group-4">OOP foundations</h3>
+<section class="card" id="m1-topic-12"><h4 class="ct"><span class="dot" style="background:#34D399"></span>Classes and objects (intro)</h4><p>A <strong>class</strong> is a blueprint; an <strong>object</strong> is an instance of it with its own data.</p>
 <pre><code class="language-java">class Student {
     int id;                    // instance variable
     String name;
@@ -529,7 +596,7 @@ Student s = new Student();     // object creation
 s.id = 1; s.name = "Anu"; s.show();
 </code></pre>
 <p><code>Student s;</code> declares a reference; a local reference is uninitialized until assigned. <code>new Student()</code> creates the object on the heap. How to prevent a class from being instantiated: make its constructor <code>private</code> or declare it <code>abstract</code>. (Constructors and full detail are in Module 2.)</p><label class="done"><input data-done="m1-topic-12" type="checkbox"/> Mark as mastered</label></section>
-<section class="card" id="m1-topic-13"><h3 class="ct"><span class="dot" style="background:#8B5CF6"></span>13. Abstract classes (intro)</h3><p>A class declared <code>abstract</code> that cannot be instantiated and may contain abstract methods (no body).</p>
+<section class="card" id="m1-topic-13"><h4 class="ct"><span class="dot" style="background:#8B5CF6"></span>Abstract classes (intro)</h4><p>A class declared <code>abstract</code> that cannot be instantiated and may contain abstract methods (no body).</p>
 <pre><code class="language-java">abstract class Shape {
     abstract double area();                       // no body
     void show() { System.out.println("Shape"); }  // concrete method allowed
@@ -540,13 +607,13 @@ class Circle extends Shape {
 }
 </code></pre>
 <p><strong>Properties:</strong> cannot be instantiated; may have both abstract and concrete methods; may have constructors and instance variables; a subclass must implement all abstract methods or itself be abstract; cannot be <code>final</code>.</p><label class="done"><input data-done="m1-topic-13" type="checkbox"/> Mark as mastered</label></section>
-<section class="card" id="m1-topic-14"><h3 class="ct"><span class="dot" style="background:#F472B6"></span>14. Interfaces (intro)</h3><p>An <strong>interface</strong> defines a contract; modern Java also permits default, static and private methods. Methods are <code>public abstract</code> by default and variables are <code>public static final</code>. A class <strong>implements</strong> it and must provide all methods. A class can implement many interfaces. (Full comparison table and examples in Module 3.)</p>
+<section class="card" id="m1-topic-14"><h4 class="ct"><span class="dot" style="background:#F472B6"></span>Interfaces (intro)</h4><p>An <strong>interface</strong> defines a contract; modern Java also permits default, static and private methods. Methods are <code>public abstract</code> by default and variables are <code>public static final</code>. A class <strong>implements</strong> it and must provide all methods. A class can implement many interfaces. (Full comparison table and examples in Module 3.)</p>
 <pre><code class="language-java">interface Printable { void print(); }
 class Doc implements Printable {
     public void print() { System.out.println("Printing"); }
 }
 </code></pre><label class="done"><input data-done="m1-topic-14" type="checkbox"/> Mark as mastered</label></section>
-<section class="card" id="m1-topic-15"><h3 class="ct"><span class="dot" style="background:#FBBF24"></span>15. The four pillars of OOP</h3><p>Running example: a bank account.</p>
+<section class="card" id="m1-topic-15"><h4 class="ct"><span class="dot" style="background:#FBBF24"></span>The four pillars of OOP</h4><p>Running example: a bank account.</p>
 <p><strong>1. Encapsulation:</strong> wrapping data and methods into one unit (class) and hiding the data with <code>private</code>, exposing it through public getters/setters. Benefit: data security.</p>
 <pre><code class="language-java">class Account {
     private double balance;
@@ -559,7 +626,7 @@ class Doc implements Printable {
 <p><strong>3. Inheritance:</strong> a subclass acquires properties and methods of a superclass using <code>extends</code>. Benefit: code reuse. <code>class SavingsAccount extends Account</code>.</p>
 <p><strong>4. Polymorphism:</strong> one name, many forms. <em>Compile-time:</em> method overloading. <em>Run-time:</em> method overriding.</p>
 <p><strong>Class vs object:</strong> a class is a blueprint (a template); an object is a real instance of it that occupies memory.</p><label class="done"><input data-done="m1-topic-15" type="checkbox"/> Mark as mastered</label></section>
-<section class="card" id="m1-topic-16"><h3 class="ct"><span class="dot" style="background:#34D399"></span>16. Procedural vs object-oriented</h3><table>
+<section class="card" id="m1-topic-16"><h4 class="ct"><span class="dot" style="background:#34D399"></span>Procedural vs object-oriented</h4><table>
 <thead>
 <tr>
 <th>Point</th>
@@ -596,82 +663,27 @@ class Doc implements Printable {
 </tbody>
 </table>
 <p><em>Fire-alarm example:</em> procedural design has functions <code>detectFire()</code>, <code>ringAlarm()</code>, <code>callBrigade()</code> sharing global data. Object-oriented design has objects <code>Sensor</code>, <code>Alarm</code>, <code>ControlPanel</code>, each with its own data and methods.</p><label class="done"><input data-done="m1-topic-16" type="checkbox"/> Mark as mastered</label></section>
-<section class="card" id="m1-topic-17"><h3 class="ct"><span class="dot" style="background:#8B5CF6"></span>17. Microservices</h3><p>An architecture where one application is built as many <strong>small, independent services</strong>, each doing one job and communicating over the network through APIs, instead of one large <strong>monolith</strong>.</p>
+<section class="card" id="m1-topic-17"><h4 class="ct"><span class="dot" style="background:#8B5CF6"></span>Microservices</h4><p>An architecture where one application is built as many <strong>small, independent services</strong>, each doing one job and communicating over the network through APIs, instead of one large <strong>monolith</strong>.</p>
 <ul>
 <li><em>Advantages:</em> independent deployment and scaling, fault isolation, freedom to use different technologies.</li>
 <li><em>Disadvantages:</em> more complex communication, testing and monitoring.</li>
 </ul><label class="done"><input data-done="m1-topic-17" type="checkbox"/> Mark as mastered</label></section>
-<section class="card" id="m1-topic-18"><h3 class="ct"><span class="dot" style="background:#F472B6"></span>18. Reading input with Scanner</h3><p>Used in many program questions that "accept N integers through the console".</p>
-<pre><code class="language-java">import java.util.Scanner;
-Scanner sc = new Scanner(System.in);
-int n = sc.nextInt();
-String name = sc.next();
-double d = sc.nextDouble();
-</code></pre><label class="done"><input data-done="m1-topic-18" type="checkbox"/> Mark as mastered</label></section>
-<section class="card" id="m1-topic-19"><h3 class="ct"><span class="dot" style="background:#FBBF24"></span>19. Lexical issues of Java</h3><p>The building blocks of a Java program: <strong>whitespace, identifiers, literals, comments, separators and keywords</strong>.</p>
-<ul>
-<li><em>Identifiers:</em> names for classes, methods, variables. They may contain letters, digits, <code>_</code> and <code>$</code>, cannot start with a digit, and cannot be a keyword. Java is case-sensitive.</li>
-<li><em>Comments:</em> <code>//</code> single-line, <code>/* */</code> multi-line, <code>/** */</code> documentation.</li>
-<li><em>Separators:</em> <code>; , ( ) { } [ ] .</code></li>
-<li><em>Keywords:</em> reserved words such as <code>class</code>, <code>public</code>, <code>static</code>, <code>final</code>.</li>
-</ul><label class="done"><input data-done="m1-topic-19" type="checkbox"/> Mark as mastered</label></section>
-<section class="card" id="m1-topic-20"><h3 class="ct"><span class="dot" style="background:#34D399"></span>20. Module 1 two-mark answer bank</h3><ol>
+<h3 class="study-group" id="m1-group-5">Exam practice</h3>
+<section class="card" id="m1-topic-20"><h4 class="ct"><span class="dot" style="background:#34D399"></span>Module 1 two-mark answer bank</h4><ol>
 <li><strong>Why is Java platform independent?</strong> Source is compiled to bytecode, which any platform's JVM can run.</li>
 <li><strong>Role of JVM:</strong> loads, verifies and executes bytecode and manages memory.</li>
 <li><strong>JIT compiler:</strong> converts hot bytecode to native code at run time for speed.</li>
-<li><strong>Why <code>main</code> is <code>public static void</code>:</strong> see section 2.</li>
+<li><strong>Why <code>main</code> is <code>public static void</code>:</strong> <a href="#m1-topic-2">review the explanation</a>.</li>
 <li><strong>Difference between <code>==</code> and <code>equals()</code>:</strong> <code>==</code> compares references; <code>equals()</code> compares content.</li>
-<li><strong>Array vs Vector:</strong> see section 7.</li>
-<li><strong>while vs do-while:</strong> see section 9.</li>
-<li><strong>Encapsulation vs abstraction:</strong> see section 15.</li>
+<li><strong>Array vs Vector:</strong> <a href="#m1-topic-7">review the explanation</a>.</li>
+<li><strong>while vs do-while:</strong> <a href="#m1-topic-9">review the explanation</a>.</li>
+<li><strong>Encapsulation vs abstraction:</strong> <a href="#m1-topic-15">review the explanation</a>.</li>
 <li><strong>Is Java purely object-oriented?</strong> No, because of primitive types.</li>
 <li><strong>Wrapper class:</strong> a class that wraps a primitive in an object, for example <code>Integer</code> for <code>int</code>.</li>
 <li><strong>Autoboxing:</strong> automatic conversion of a primitive to its wrapper.</li>
 <li><strong>Microservices:</strong> small independent services communicating through APIs.</li>
 </ol><label class="done"><input data-done="m1-topic-20" type="checkbox"/> Mark as mastered</label></section>
-<section class="card" id="m1-topic-21"><h3 class="ct"><span class="dot" style="background:#8B5CF6"></span>Java execution — from source to output</h3><p><strong>Concept:</strong> The JDK supplies development tools; the JVM executes class files; the runtime includes libraries needed by the program.</p><p><strong>How it works:</strong> The compiler checks types, then the class loader loads bytecode. Linking verifies and prepares classes; initialization executes static initializers. The interpreter and JIT execute instructions.</p><h4>Worked example</h4><pre><code class="language-java">class Hello {
- public static void main(String[] args) {
-  System.out.println("Hello");
- }
-}</code></pre><h4>Expected result</h4><pre><code>Hello</code></pre><p><strong>Explanation:</strong> Save as Hello.java, run javac Hello.java, then java Hello. A class file is not a native executable.</p><p class="trap"><strong>Common mistake:</strong> The JVM implementation is platform-specific; bytecode is portable only with a compatible runtime and dependencies.</p><label class="done"><input data-done="m1-topic-21" type="checkbox"/> Mark as mastered</label></section><section class="card" id="m1-topic-22"><h3 class="ct"><span class="dot" style="background:#8B5CF6"></span>Primitive values, scope and conversions</h3><p><strong>Concept:</strong> A primitive stores a value; a reference variable stores a reference to an object.</p><p><strong>How it works:</strong> Fields receive default values; local variables must be definitely assigned. Widening is usually automatic but may lose precision; narrowing needs a cast and can overflow.</p><h4>Worked example</h4><pre><code class="language-java">int a = 7;
-System.out.println(a / 2);
-System.out.println((double)a / 2);
-System.out.println((byte)130);
-Integer boxed = a;
-int unboxed = boxed;</code></pre><h4>Expected result</h4><pre><code>3
-3.5
--126</code></pre><p><strong>Explanation:</strong> Integer division truncates toward zero. A byte holds -128 to 127; narrowing retains the low eight bits.</p><p class="trap"><strong>Common mistake:</strong> Unboxing null throws NullPointerException; boolean cannot be cast to int.</p><label class="done"><input data-done="m1-topic-22" type="checkbox"/> Mark as mastered</label></section><section class="card" id="m1-topic-23"><h3 class="ct"><span class="dot" style="background:#8B5CF6"></span>Arrays — traversal and matrix processing</h3><p><strong>Concept:</strong> An array has fixed length and zero-based indices. A two-dimensional array is an array of arrays.</p><p><strong>How it works:</strong> Use length to bound loops; each row may have a different length.</p><h4>Worked example</h4><pre><code class="language-java">int[][] a = {{1,2},{3,4,5}};
-int sum = 0;
-for (int i=0; i&lt;a.length; i++)
- for (int j=0; j&lt;a[i].length; j++)
-  sum += a[i][j];
-System.out.println(sum);</code></pre><h4>Expected result</h4><pre><code>15</code></pre><p><strong>Explanation:</strong> The outer loop selects a row; the inner loop visits each element.</p><p class="trap"><strong>Common mistake:</strong> Index equal to length is invalid; arrays are objects, not resizable containers.</p><label class="done"><input data-done="m1-topic-23" type="checkbox"/> Mark as mastered</label></section><section class="card" id="m1-topic-24"><h3 class="ct"><span class="dot" style="background:#8B5CF6"></span>Strings and Vector — trace the state</h3><p><strong>Concept:</strong> String is immutable; Vector is a resizable indexed collection.</p><p><strong>How it works:</strong> A string operation returns a result rather than changing the original. Vector size counts elements, capacity counts available storage.</p><h4>Worked example</h4><pre><code class="language-java">String a = "java";
-a.toUpperCase();
-System.out.println(a);
-a = a.toUpperCase();
-System.out.println(a);
-java.util.Vector&lt;Integer&gt; v = new java.util.Vector&lt;&gt;();
-v.add(10); v.add(20); v.add(1,15);
-v.remove(Integer.valueOf(20));
-System.out.println(v);</code></pre><h4>Expected result</h4><pre><code>java
-JAVA
-[10, 15]</code></pre><p><strong>Explanation:</strong> remove(Integer.valueOf(20)) removes the value, not index 20.</p><p class="trap"><strong>Common mistake:</strong> String equality uses equals; Vector synchronization does not make every compound operation atomic.</p><label class="done"><input data-done="m1-topic-24" type="checkbox"/> Mark as mastered</label></section><section class="card" id="m1-topic-25"><h3 class="ct"><span class="dot" style="background:#8B5CF6"></span>Operators and control flow — worked trace</h3><p><strong>Concept:</strong> Operators compute values; control statements choose or repeat actions.</p><p><strong>How it works:</strong> Precedence determines grouping; short-circuit operators may skip evaluation. Prefix increments before yielding a value; postfix yields the old value.</p><h4>Worked example</h4><pre><code class="language-java">int x=3;
-System.out.println(x++ + ++x);
-for(int i=1;i&lt;=5;i++){
- if(i==2) continue;
- if(i==4) break;
- System.out.print(i+" ");
-}</code></pre><h4>Expected result</h4><pre><code>8
-1 3</code></pre><p><strong>Explanation:</strong> x++ yields 3 and sets x to 4; ++x yields 5. Continue skips 2; break stops at 4.</p><p class="trap"><strong>Common mistake:</strong> Use parentheses for clarity; assignment = is not equality ==.</p><label class="done"><input data-done="m1-topic-25" type="checkbox"/> Mark as mastered</label></section><section class="card" id="m1-topic-26"><h3 class="ct"><span class="dot" style="background:#8B5CF6"></span>Methods, arguments and OOP design</h3><p><strong>Concept:</strong> A method separates a reusable operation from its caller. A class combines state and behavior; abstraction exposes a useful contract.</p><p><strong>How it works:</strong> Parameters are declarations; arguments are actual values. Varargs accepts zero or more values. Microservices separate independently deployable business capabilities, unlike ordinary classes within one process.</p><h4>Worked example</h4><pre><code class="language-java">class Demo {
- static int sum(int... values){
-  int total=0;
-  for(int v:values) total+=v;
-  return total;
- }
- public static void main(String[] args){
-  System.out.println(sum(2,3,4));
- }
-}</code></pre><h4>Expected result</h4><pre><code>9</code></pre><p><strong>Explanation:</strong> The compiler packages the arguments into an array. A return transfers the result to the caller.</p><p class="trap"><strong>Common mistake:</strong> Only one varargs parameter is allowed and it must be last.</p><label class="done"><input data-done="m1-topic-26" type="checkbox"/> Mark as mastered</label></section><section class="card" id="m1-topic-27"><h3 class="ct"><span class="dot" style="background:#8B5CF6"></span>21. Programs to practise on paper</h3><ol>
+<section class="card" id="m1-topic-27"><h4 class="ct"><span class="dot" style="background:#8B5CF6"></span>Programs to practise on paper</h4><ol>
 <li>Reverse a number and check palindrome.</li>
 <li>Switch case: month number to month name.</li>
 <li>Add two numbers from command-line arguments.</li>
@@ -680,7 +692,10 @@ for(int i=1;i&lt;=5;i++){
 <li>Read N integers with <code>Scanner</code> and find their sum and largest.</li>
 <li>Sum with varargs.</li>
 <li>Count occurrences of a word in a sentence.</li>
-</ol><label class="done"><input data-done="m1-topic-27" type="checkbox"/> Mark as mastered</label></section></main><main class="pane" id="m2"><div class="mh" style="background:#F472B6"><h2>Module 2: Core OOP in Java</h2></div><details class="tocbox"><summary>Topic index</summary><ol class="toc"><li><a href="#m2-topic-1">Classes, objects and constructors</a></li><li><a href="#m2-topic-2">Access modifiers</a></li><li><a href="#m2-topic-3">Overloading, objects as parameters, recursion</a></li><li><a href="#m2-topic-4">static, final and inner classes</a></li><li><a href="#m2-topic-5">Inheritance and super</a></li><li><a href="#m2-topic-6">Overriding and dynamic method dispatch</a></li><li><a href="#m2-topic-7">Declaring objects, references and constructors</a></li><li><a href="#m2-topic-8">Method overloading — all three forms</a></li><li><a href="#m2-topic-9">Objects as parameters and returning objects</a></li><li><a href="#m2-topic-10">Recursion — stack and termination</a></li><li><a href="#m2-topic-11">Static members and final variables</a></li><li><a href="#m2-topic-12">Nested classes and inner classes</a></li><li><a href="#m2-topic-13">Inheritance, protected access and super</a></li><li><a href="#m2-topic-14">Overriding, dispatch and final inheritance</a></li><li><a href="#m2-topic-15">Important questions (Module 2)</a></li></ol></details><section class="card" id="m2-topic-1"><h3 class="ct"><span class="dot" style="background:#8B5CF6"></span>Classes, objects and constructors</h3><p>A <strong>class</strong> is a blueprint; an <strong>object</strong> is an instance. <code>new</code> allocates the object on the heap; the variable only holds a reference.</p>
+</ol><label class="done"><input data-done="m1-topic-27" type="checkbox"/> Mark as mastered</label></section>
+<section class="card revision" id="m1-revision"><h3>Last one-minute revision</h3><ul><li>Trace execution: <code>.java → javac → .class → JVM</code>. The JDK provides development tools, including the compiler.</li><li>Recall <code>public static void main(String[] args)</code>. Command-line arguments arrive as strings. A varargs parameter goes last.</li><li>An array has fixed length, a <code>Vector</code> can grow, and a <code>String</code> is immutable. Use <code>equals()</code> for string contents.</li><li>Integer division truncates toward zero. A <code>do-while</code> runs at least once. <code>break</code> exits and <code>continue</code> skips to the next iteration.</li><li>Name the four pillars and give an example of each: abstraction, encapsulation, inheritance and polymorphism.</li></ul><p><a href="#revision">Review all four modules</a></p></section></main><main class="pane" id="m2"><div class="mh" style="background:#F472B6"><h2>Module 2: Core OOP in Java</h2></div><div class="card study-guide"><p><strong>Exam focus.</strong> Trace constructor order and an overridden call through a superclass reference. Explain which object each reference points to.</p><p><a href="#m2-group-5">Exam practice</a> · <a href="#m2-revision">Last one-minute revision</a> · <a href="#revision">All-module revision</a></p></div><details class="tocbox"><summary>Topic index</summary><ul class="toc"><li><a href="#m2-group-1">Classes, constructors and access</a><ul><li><a href="#m2-topic-1">Classes, objects and constructors</a></li><li><a href="#m2-topic-2">Access modifiers</a></li><li><a href="#m2-topic-7">Declaring objects, references and constructors</a></li></ul></li><li><a href="#m2-group-2">Overloading, references and recursion</a><ul><li><a href="#m2-topic-3">Overloading, objects as parameters, recursion</a></li><li><a href="#m2-topic-8">Method overloading — all three forms</a></li><li><a href="#m2-topic-9">Objects as parameters and returning objects</a></li><li><a href="#m2-topic-10">Recursion — stack and termination</a></li></ul></li><li><a href="#m2-group-3">Class members and nested classes</a><ul><li><a href="#m2-topic-4">static, final and inner classes</a></li><li><a href="#m2-topic-11">Static members and final variables</a></li><li><a href="#m2-topic-12">Nested classes and inner classes</a></li></ul></li><li><a href="#m2-group-4">Inheritance and runtime polymorphism</a><ul><li><a href="#m2-topic-5">Inheritance and super</a></li><li><a href="#m2-topic-13">Inheritance, protected access and super</a></li><li><a href="#m2-topic-6">Overriding and dynamic method dispatch</a></li><li><a href="#m2-topic-14">Overriding, dispatch and final inheritance</a></li></ul></li><li><a href="#m2-group-5">Exam practice</a><ul><li><a href="#m2-topic-15">Important questions (Module 2)</a></li></ul></li></ul></details>
+<h3 class="study-group" id="m2-group-1">Classes, constructors and access</h3>
+<section class="card" id="m2-topic-1"><h4 class="ct"><span class="dot" style="background:#8B5CF6"></span>Classes, objects and constructors</h4><p>A <strong>class</strong> is a blueprint; an <strong>object</strong> is an instance. <code>new</code> allocates the object on the heap; the variable only holds a reference.</p>
 <p>A <strong>constructor</strong> is a special method that initialises an object. Properties: same name as the class, no return type, called automatically by <code>new</code>, can be overloaded, cannot be <code>static</code>, <code>final</code> or <code>abstract</code>. If you write none, the compiler adds a default one.</p>
 <pre><code class="language-java">class Box {
     int l, b, h;
@@ -691,7 +706,7 @@ for(int i=1;i&lt;=5;i++){
 }
 </code></pre>
 <p><strong><code>this</code></strong>: (1) refers to the current object (<code>this.id = id</code>), (2) calls another constructor (<code>this(1,1,1)</code>, first statement), (3) passes or returns the current object.</p><label class="done"><input data-done="m2-topic-1" type="checkbox"/> Mark as mastered</label></section>
-<section class="card" id="m2-topic-2"><h3 class="ct"><span class="dot" style="background:#F472B6"></span>Access modifiers</h3><table>
+<section class="card" id="m2-topic-2"><h4 class="ct"><span class="dot" style="background:#F472B6"></span>Access modifiers</h4><table>
 <thead>
 <tr>
 <th>Modifier</th>
@@ -732,13 +747,56 @@ for(int i=1;i&lt;=5;i++){
 </tr>
 </tbody>
 </table><label class="done"><input data-done="m2-topic-2" type="checkbox"/> Mark as mastered</label></section>
-<section class="card" id="m2-topic-3"><h3 class="ct"><span class="dot" style="background:#FBBF24"></span>Overloading, objects as parameters, recursion</h3><p><strong>Method overloading</strong> is the same name with a different parameter list in one class (compile-time polymorphism).</p>
+<section class="card" id="m2-topic-7"><h4 class="ct"><span class="dot" style="background:#F472B6"></span>Declaring objects, references and constructors</h4><p><strong>Concept:</strong> A class defines fields and methods. An object is an instance with identity and state. A constructor initializes it.</p><p><strong>How it works:</strong> Declaration alone does not allocate an object. Assignment between references creates an alias, not a copy. A compiler-generated default constructor exists only when no constructor is declared.</p><h4>Worked example</h4><pre><code class="language-java">class Box {
+ int width;
+ Box(){ this(1); }
+ Box(int width){ this.width=width; }
+ Box(Box other){ this(other.width); }
+}
+class Demo {
+ public static void main(String[] args){
+  Box a=new Box(5), b=a, c=new Box(a);
+  b.width=9;
+  System.out.println(a.width+" "+c.width);
+ }
+}</code></pre><h4>Expected result</h4><pre><code>9 5</code></pre><p><strong>Explanation:</strong> a and b refer to one object; c is a separate copy. this.width names the field, width names the parameter.</p><p class="trap"><strong>Common mistake:</strong> Constructors have no return type, are not inherited and cannot be overridden. In traditional Java constructor chaining starts with this(...) or super(...).</p><label class="done"><input data-done="m2-topic-7" type="checkbox"/> Mark as mastered</label></section>
+<h3 class="study-group" id="m2-group-2">Overloading, references and recursion</h3>
+<section class="card" id="m2-topic-3"><h4 class="ct"><span class="dot" style="background:#FBBF24"></span>Overloading, objects as parameters, recursion</h4><p><strong>Method overloading</strong> is the same name with a different parameter list in one class (compile-time polymorphism).</p>
 <pre><code class="language-java">double area(double r) { return 3.14 * r * r; }
 double area(double l, double b) { return l * b; }
 static int fact(int n) { return n &lt;= 1 ? 1 : n * fact(n - 1); }  // recursion needs a base case
 </code></pre>
 <p>Java is always <strong>pass-by-value</strong>. For objects the reference is copied, so a method can change the object's fields.</p><label class="done"><input data-done="m2-topic-3" type="checkbox"/> Mark as mastered</label></section>
-<section class="card" id="m2-topic-4"><h3 class="ct"><span class="dot" style="background:#34D399"></span>static, final and inner classes</h3><ul>
+<section class="card" id="m2-topic-8"><h4 class="ct"><span class="dot" style="background:#F472B6"></span>Method overloading — all three forms</h4><p><strong>Concept:</strong> Overloading means same method name with distinct parameter lists.</p><p><strong>How it works:</strong> The compiler selects an applicable overload using argument count, types and order; exact matches generally beat widening. Return type alone is not a signature difference.</p><h4>Worked example</h4><pre><code class="language-java">class Demo {
+ static void f(int x){System.out.println("int");}
+ static void f(double x){System.out.println("double");}
+ static void f(int x,int y){System.out.println("two");}
+ static void f(int x,String y){System.out.println("int first");}
+ static void f(String x,int y){System.out.println("String first");}
+ public static void main(String[] args){
+  f(2); f(2.5); f(2,3); f("a",2);
+ }
+}</code></pre><h4>Expected result</h4><pre><code>int
+double
+two
+String first</code></pre><p><strong>Explanation:</strong> A short argument can widen to int. Two equally suitable overloads may cause ambiguity.</p><p class="trap"><strong>Common mistake:</strong> Changing only return type or parameter names is illegal.</p><label class="done"><input data-done="m2-topic-8" type="checkbox"/> Mark as mastered</label></section>
+<section class="card" id="m2-topic-9"><h4 class="ct"><span class="dot" style="background:#F472B6"></span>Objects as parameters and returning objects</h4><p><strong>Concept:</strong> Java passes every argument by value, including reference values. Methods can return object references.</p><p><strong>How it works:</strong> A copied reference can mutate the shared object, but assigning a new object to the parameter does not change the caller reference.</p><h4>Worked example</h4><pre><code class="language-java">class Box {
+ int n; Box(int n){this.n=n;}
+ static void change(Box b){b.n=8; b=new Box(99);}
+ Box plus(Box b){return new Box(n+b.n);}
+ public static void main(String[] args){
+  Box a=new Box(2); change(a);
+  Box c=a.plus(new Box(3));
+  System.out.println(a.n+" "+c.n);
+ }
+}</code></pre><h4>Expected result</h4><pre><code>8 11</code></pre><p><strong>Explanation:</strong> change modifies the original field before reassigning its local reference. plus returns a newly constructed object.</p><p class="trap"><strong>Common mistake:</strong> Returning this returns the same object, not a copy.</p><label class="done"><input data-done="m2-topic-9" type="checkbox"/> Mark as mastered</label></section>
+<section class="card" id="m2-topic-10"><h4 class="ct"><span class="dot" style="background:#F472B6"></span>Recursion — stack and termination</h4><p><strong>Concept:</strong> Recursion is a method calling itself directly or indirectly.</p><p><strong>How it works:</strong> Every call has its own stack frame. A base case stops the calls; the recursive case reduces the problem.</p><h4>Worked example</h4><pre><code class="language-java">static int fact(int n){
+ if(n&lt;0) throw new IllegalArgumentException();
+ if(n&lt;=1) return 1;
+ return n*fact(n-1);
+}</code></pre><h4>Expected result</h4><pre><code>fact(4) = 24</code></pre><p><strong>Explanation:</strong> fact(4) → 4 × fact(3) → 4 × 3 × fact(2) → 4 × 3 × 2 × fact(1). Returning gives 1, 2, 6, 24.</p><p class="trap"><strong>Common mistake:</strong> Missing termination can cause StackOverflowError; int factorial overflows for sufficiently large inputs.</p><label class="done"><input data-done="m2-topic-10" type="checkbox"/> Mark as mastered</label></section>
+<h3 class="study-group" id="m2-group-3">Class members and nested classes</h3>
+<section class="card" id="m2-topic-4"><h4 class="ct"><span class="dot" style="background:#34D399"></span>static, final and inner classes</h4><ul>
 <li><strong>static</strong> members belong to the class (one shared copy). Static methods cannot use <code>this</code>/<code>super</code>.</li>
 <li><strong>final</strong> variable = assignable only once; final method = cannot be overridden; final class = cannot be inherited.</li>
 <li><strong>Inner class</strong>: a class inside a class; it can access private members of the outer class.</li>
@@ -746,14 +804,51 @@ static int fact(int n) { return n &lt;= 1 ? 1 : n * fact(n - 1); }  // recursion
 <pre><code class="language-java">class Counter { static int count; Counter() { count++; } }
 class Outer { private int x = 10; class Inner { void show() { System.out.println(x); } } }
 </code></pre><label class="done"><input data-done="m2-topic-4" type="checkbox"/> Mark as mastered</label></section>
-<section class="card" id="m2-topic-5"><h3 class="ct"><span class="dot" style="background:#8B5CF6"></span>Inheritance and super</h3><p><code>class Sub extends Super</code> reuses the parent's non-private members. Types: single, multilevel, hierarchical. <strong>Multiple inheritance is not supported with classes</strong> (ambiguity); use interfaces.</p>
+<section class="card" id="m2-topic-11"><h4 class="ct"><span class="dot" style="background:#F472B6"></span>Static members and final variables</h4><p><strong>Concept:</strong> Static members belong to a class; instance members belong to individual objects. final permits only one assignment.</p><p><strong>How it works:</strong> Static initialization occurs when a class is initialized. Static methods have no implicit this. A final reference cannot be reassigned but its object may remain mutable.</p><h4>Worked example</h4><pre><code class="language-java">class Demo {
+ static int count;
+ static { count=10; }
+ final int id;
+ Demo(){id=++count;}
+ public static void main(String[] args){
+  final Demo a=new Demo();
+  Demo b=new Demo();
+  System.out.println(a.id+" "+b.id+" "+count);
+ }
+}</code></pre><h4>Expected result</h4><pre><code>11 12 12</code></pre><p><strong>Explanation:</strong> Each id is initialized once; count is shared. A blank final field must be assigned on every constructor path.</p><p class="trap"><strong>Common mistake:</strong> static final is a class-level constant when initialized with a constant expression; final alone does not imply immutability.</p><label class="done"><input data-done="m2-topic-11" type="checkbox"/> Mark as mastered</label></section>
+<section class="card" id="m2-topic-12"><h4 class="ct"><span class="dot" style="background:#F472B6"></span>Nested classes and inner classes</h4><p><strong>Concept:</strong> A nested class is declared inside another class. A non-static nested class is an inner class.</p><p><strong>How it works:</strong> An inner object has an enclosing instance. A static nested class does not; it needs an outer object to access instance fields. Local classes occur inside blocks; anonymous classes have no declared name.</p><h4>Worked example</h4><pre><code class="language-java">class Outer {
+ private int x=7;
+ class Inner {int get(){return x;}}
+ static class Nested {int get(){return 9;}}
+ public static void main(String[] args){
+  Outer o=new Outer();
+  System.out.println(o.new Inner().get());
+  System.out.println(new Outer.Nested().get());
+ }
+}</code></pre><h4>Expected result</h4><pre><code>7
+9</code></pre><p><strong>Explanation:</strong> Inner accesses the enclosing object’s private field. Nested is created without an Outer instance.</p><p class="trap"><strong>Common mistake:</strong> Local and anonymous classes can capture final or effectively final local variables.</p><label class="done"><input data-done="m2-topic-12" type="checkbox"/> Mark as mastered</label></section>
+<h3 class="study-group" id="m2-group-4">Inheritance and runtime polymorphism</h3>
+<section class="card" id="m2-topic-5"><h4 class="ct"><span class="dot" style="background:#8B5CF6"></span>Inheritance and super</h4><p><code>class Sub extends Super</code> reuses the parent's non-private members. Types: single, multilevel, hierarchical. <strong>Multiple inheritance is not supported with classes</strong> (ambiguity); use interfaces.</p>
 <p><strong>super</strong>: access a hidden parent member, call a parent method, call the parent constructor (<code>super(args)</code>, first statement). Constructors run <strong>top-down</strong>: superclass first.</p>
 <pre><code class="language-java">class A { A() { System.out.println("A"); } }
 class B extends A { B() { System.out.println("B"); } }
 class C extends B { C() { System.out.println("C"); } }
 // new C() prints A B C
 </code></pre><label class="done"><input data-done="m2-topic-5" type="checkbox"/> Mark as mastered</label></section>
-<section class="card" id="m2-topic-6"><h3 class="ct"><span class="dot" style="background:#F472B6"></span>Overriding and dynamic method dispatch</h3><p><strong>Overriding</strong>: a subclass redefines a parent method with the same name and parameters (run-time polymorphism). <strong>Dynamic method dispatch</strong>: the overridden method is chosen at run time from the type of the <em>object</em>, not the reference.</p>
+<section class="card" id="m2-topic-13"><h4 class="ct"><span class="dot" style="background:#F472B6"></span>Inheritance, protected access and super</h4><p><strong>Concept:</strong> Inheritance models an IS-A relationship. A subclass extends one direct superclass.</p><p><strong>How it works:</strong> Single: A→B; multilevel: A→B→C; hierarchical: A→B and A→C. Multiple class inheritance is disallowed; interfaces support multiple contracts and hybrid structures. protected allows same-package access and restricted subclass access across packages.</p><h4>Worked example</h4><pre><code class="language-java">class A {
+ protected int x=5;
+ A(int n){System.out.println("A "+n);}
+ void show(){System.out.println("parent");}
+}
+class B extends A {
+ int x=9;
+ B(){super(3); System.out.println("B");}
+ void show(){super.show(); System.out.println(super.x+" "+x);}
+ public static void main(String[] args){new B().show();}
+}</code></pre><h4>Expected result</h4><pre><code>A 3
+B
+parent
+5 9</code></pre><p><strong>Explanation:</strong> Superclass initialization precedes subclass initialization. super accesses the parent implementation or hidden field.</p><p class="trap"><strong>Common mistake:</strong> If parent has no accessible no-arg constructor, explicitly call an accessible parameterized constructor. Across packages, protected access through arbitrary parent references is not allowed.</p><label class="done"><input data-done="m2-topic-13" type="checkbox"/> Mark as mastered</label></section>
+<section class="card" id="m2-topic-6"><h4 class="ct"><span class="dot" style="background:#F472B6"></span>Overriding and dynamic method dispatch</h4><p><strong>Overriding</strong>: a subclass redefines a parent method with the same name and parameters (run-time polymorphism). <strong>Dynamic method dispatch</strong>: the overridden method is chosen at run time from the type of the <em>object</em>, not the reference.</p>
 <pre><code class="language-java">class Shape { void draw() { System.out.println("Shape"); } }
 class Circle extends Shape { @Override void draw() { System.out.println("Circle"); } }
 Shape s = new Circle();
@@ -785,77 +880,7 @@ s.draw();   // Circle
 </tr>
 </tbody>
 </table><label class="done"><input data-done="m2-topic-6" type="checkbox"/> Mark as mastered</label></section>
-<section class="card" id="m2-topic-7"><h3 class="ct"><span class="dot" style="background:#F472B6"></span>Declaring objects, references and constructors</h3><p><strong>Concept:</strong> A class defines fields and methods. An object is an instance with identity and state. A constructor initializes it.</p><p><strong>How it works:</strong> Declaration alone does not allocate an object. Assignment between references creates an alias, not a copy. A compiler-generated default constructor exists only when no constructor is declared.</p><h4>Worked example</h4><pre><code class="language-java">class Box {
- int width;
- Box(){ this(1); }
- Box(int width){ this.width=width; }
- Box(Box other){ this(other.width); }
-}
-class Demo {
- public static void main(String[] args){
-  Box a=new Box(5), b=a, c=new Box(a);
-  b.width=9;
-  System.out.println(a.width+" "+c.width);
- }
-}</code></pre><h4>Expected result</h4><pre><code>9 5</code></pre><p><strong>Explanation:</strong> a and b refer to one object; c is a separate copy. this.width names the field, width names the parameter.</p><p class="trap"><strong>Common mistake:</strong> Constructors have no return type, are not inherited and cannot be overridden. In traditional Java constructor chaining starts with this(...) or super(...).</p><label class="done"><input data-done="m2-topic-7" type="checkbox"/> Mark as mastered</label></section><section class="card" id="m2-topic-8"><h3 class="ct"><span class="dot" style="background:#F472B6"></span>Method overloading — all three forms</h3><p><strong>Concept:</strong> Overloading means same method name with distinct parameter lists.</p><p><strong>How it works:</strong> The compiler selects an applicable overload using argument count, types and order; exact matches generally beat widening. Return type alone is not a signature difference.</p><h4>Worked example</h4><pre><code class="language-java">class Demo {
- static void f(int x){System.out.println("int");}
- static void f(double x){System.out.println("double");}
- static void f(int x,int y){System.out.println("two");}
- static void f(int x,String y){System.out.println("int first");}
- static void f(String x,int y){System.out.println("String first");}
- public static void main(String[] args){
-  f(2); f(2.5); f(2,3); f("a",2);
- }
-}</code></pre><h4>Expected result</h4><pre><code>int
-double
-two
-String first</code></pre><p><strong>Explanation:</strong> A short argument can widen to int. Two equally suitable overloads may cause ambiguity.</p><p class="trap"><strong>Common mistake:</strong> Changing only return type or parameter names is illegal.</p><label class="done"><input data-done="m2-topic-8" type="checkbox"/> Mark as mastered</label></section><section class="card" id="m2-topic-9"><h3 class="ct"><span class="dot" style="background:#F472B6"></span>Objects as parameters and returning objects</h3><p><strong>Concept:</strong> Java passes every argument by value, including reference values. Methods can return object references.</p><p><strong>How it works:</strong> A copied reference can mutate the shared object, but assigning a new object to the parameter does not change the caller reference.</p><h4>Worked example</h4><pre><code class="language-java">class Box {
- int n; Box(int n){this.n=n;}
- static void change(Box b){b.n=8; b=new Box(99);}
- Box plus(Box b){return new Box(n+b.n);}
- public static void main(String[] args){
-  Box a=new Box(2); change(a);
-  Box c=a.plus(new Box(3));
-  System.out.println(a.n+" "+c.n);
- }
-}</code></pre><h4>Expected result</h4><pre><code>8 11</code></pre><p><strong>Explanation:</strong> change modifies the original field before reassigning its local reference. plus returns a newly constructed object.</p><p class="trap"><strong>Common mistake:</strong> Returning this returns the same object, not a copy.</p><label class="done"><input data-done="m2-topic-9" type="checkbox"/> Mark as mastered</label></section><section class="card" id="m2-topic-10"><h3 class="ct"><span class="dot" style="background:#F472B6"></span>Recursion — stack and termination</h3><p><strong>Concept:</strong> Recursion is a method calling itself directly or indirectly.</p><p><strong>How it works:</strong> Every call has its own stack frame. A base case stops the calls; the recursive case reduces the problem.</p><h4>Worked example</h4><pre><code class="language-java">static int fact(int n){
- if(n&lt;0) throw new IllegalArgumentException();
- if(n&lt;=1) return 1;
- return n*fact(n-1);
-}</code></pre><h4>Expected result</h4><pre><code>fact(4) = 24</code></pre><p><strong>Explanation:</strong> fact(4) → 4 × fact(3) → 4 × 3 × fact(2) → 4 × 3 × 2 × fact(1). Returning gives 1, 2, 6, 24.</p><p class="trap"><strong>Common mistake:</strong> Missing termination can cause StackOverflowError; int factorial overflows for sufficiently large inputs.</p><label class="done"><input data-done="m2-topic-10" type="checkbox"/> Mark as mastered</label></section><section class="card" id="m2-topic-11"><h3 class="ct"><span class="dot" style="background:#F472B6"></span>Static members and final variables</h3><p><strong>Concept:</strong> Static members belong to a class; instance members belong to individual objects. final permits only one assignment.</p><p><strong>How it works:</strong> Static initialization occurs when a class is initialized. Static methods have no implicit this. A final reference cannot be reassigned but its object may remain mutable.</p><h4>Worked example</h4><pre><code class="language-java">class Demo {
- static int count;
- static { count=10; }
- final int id;
- Demo(){id=++count;}
- public static void main(String[] args){
-  final Demo a=new Demo();
-  Demo b=new Demo();
-  System.out.println(a.id+" "+b.id+" "+count);
- }
-}</code></pre><h4>Expected result</h4><pre><code>11 12 12</code></pre><p><strong>Explanation:</strong> Each id is initialized once; count is shared. A blank final field must be assigned on every constructor path.</p><p class="trap"><strong>Common mistake:</strong> static final is a class-level constant when initialized with a constant expression; final alone does not imply immutability.</p><label class="done"><input data-done="m2-topic-11" type="checkbox"/> Mark as mastered</label></section><section class="card" id="m2-topic-12"><h3 class="ct"><span class="dot" style="background:#F472B6"></span>Nested classes and inner classes</h3><p><strong>Concept:</strong> A nested class is declared inside another class. A non-static nested class is an inner class.</p><p><strong>How it works:</strong> An inner object has an enclosing instance. A static nested class does not; it needs an outer object to access instance fields. Local classes occur inside blocks; anonymous classes have no declared name.</p><h4>Worked example</h4><pre><code class="language-java">class Outer {
- private int x=7;
- class Inner {int get(){return x;}}
- static class Nested {int get(){return 9;}}
- public static void main(String[] args){
-  Outer o=new Outer();
-  System.out.println(o.new Inner().get());
-  System.out.println(new Outer.Nested().get());
- }
-}</code></pre><h4>Expected result</h4><pre><code>7
-9</code></pre><p><strong>Explanation:</strong> Inner accesses the enclosing object’s private field. Nested is created without an Outer instance.</p><p class="trap"><strong>Common mistake:</strong> Local and anonymous classes can capture final or effectively final local variables.</p><label class="done"><input data-done="m2-topic-12" type="checkbox"/> Mark as mastered</label></section><section class="card" id="m2-topic-13"><h3 class="ct"><span class="dot" style="background:#F472B6"></span>Inheritance, protected access and super</h3><p><strong>Concept:</strong> Inheritance models an IS-A relationship. A subclass extends one direct superclass.</p><p><strong>How it works:</strong> Single: A→B; multilevel: A→B→C; hierarchical: A→B and A→C. Multiple class inheritance is disallowed; interfaces support multiple contracts and hybrid structures. protected allows same-package access and restricted subclass access across packages.</p><h4>Worked example</h4><pre><code class="language-java">class A {
- protected int x=5;
- A(int n){System.out.println("A "+n);}
- void show(){System.out.println("parent");}
-}
-class B extends A {
- int x=9;
- B(){super(3); System.out.println("B");}
- void show(){super.show(); System.out.println(super.x+" "+x);}
- public static void main(String[] args){new B().show();}
-}</code></pre><h4>Expected result</h4><pre><code>A 3
-B
-parent
-5 9</code></pre><p><strong>Explanation:</strong> Superclass initialization precedes subclass initialization. super accesses the parent implementation or hidden field.</p><p class="trap"><strong>Common mistake:</strong> If parent has no accessible no-arg constructor, explicitly call an accessible parameterized constructor. Across packages, protected access through arbitrary parent references is not allowed.</p><label class="done"><input data-done="m2-topic-13" type="checkbox"/> Mark as mastered</label></section><section class="card" id="m2-topic-14"><h3 class="ct"><span class="dot" style="background:#F472B6"></span>Overriding, dispatch and final inheritance</h3><p><strong>Concept:</strong> Overriding replaces an inherited instance method implementation with a compatible subclass implementation.</p><p><strong>How it works:</strong> Runtime dispatch chooses the method from the actual object. The reference type determines which members are accessible at compile time. Fields and static methods are not dynamically dispatched.</p><h4>Worked example</h4><pre><code class="language-java">class A {int x=1; void show(){System.out.println("A");}}
+<section class="card" id="m2-topic-14"><h4 class="ct"><span class="dot" style="background:#F472B6"></span>Overriding, dispatch and final inheritance</h4><p><strong>Concept:</strong> Overriding replaces an inherited instance method implementation with a compatible subclass implementation.</p><p><strong>How it works:</strong> Runtime dispatch chooses the method from the actual object. The reference type determines which members are accessible at compile time. Fields and static methods are not dynamically dispatched.</p><h4>Worked example</h4><pre><code class="language-java">class A {int x=1; void show(){System.out.println("A");}}
 class B extends A {int x=2; @Override void show(){System.out.println("B");}}
 class Demo {
  public static void main(String[] args){
@@ -864,7 +889,9 @@ class Demo {
  }
 }</code></pre><h4>Expected result</h4><pre><code>B
 1
-2</code></pre><p><strong>Explanation:</strong> Upcasting is automatic; checked downcasting can expose subclass members. Overriding allows covariant reference returns, cannot reduce visibility or broaden checked exceptions.</p><p class="trap"><strong>Common mistake:</strong> final methods cannot be overridden; final classes cannot be extended. Private methods are not inherited and static methods are hidden, not overridden.</p><label class="done"><input data-done="m2-topic-14" type="checkbox"/> Mark as mastered</label></section><section class="card" id="m2-topic-15"><h3 class="ct"><span class="dot" style="background:#FBBF24"></span>Important questions (Module 2)</h3><ol>
+2</code></pre><p><strong>Explanation:</strong> Upcasting is automatic; checked downcasting can expose subclass members. Overriding allows covariant reference returns, cannot reduce visibility or broaden checked exceptions.</p><p class="trap"><strong>Common mistake:</strong> final methods cannot be overridden; final classes cannot be extended. Private methods are not inherited and static methods are hidden, not overridden.</p><label class="done"><input data-done="m2-topic-14" type="checkbox"/> Mark as mastered</label></section>
+<h3 class="study-group" id="m2-group-5">Exam practice</h3>
+<section class="card" id="m2-topic-15"><h4 class="ct"><span class="dot" style="background:#FBBF24"></span>Important questions (Module 2)</h4><ol>
 <li>Properties and types of constructors, with a program.</li>
 <li>Uses of <code>this</code>, <code>super</code>, <code>final</code> and <code>static</code>.</li>
 <li>Access-modifier visibility table.</li>
@@ -872,7 +899,10 @@ class Demo {
 <li>Order of constructor calls in multilevel inheritance.</li>
 <li>Why is multiple inheritance not supported through classes?</li>
 <li>Pass-by-value for objects; objects as parameters.</li>
-</ol><label class="done"><input data-done="m2-topic-15" type="checkbox"/> Mark as mastered</label></section></main><main class="pane" id="m3"><div class="mh" style="background:#FBBF24"><h2>Module 3: Packages, exceptions, patterns</h2></div><details class="tocbox"><summary>Topic index</summary><ol class="toc"><li><a href="#m3-topic-1">Packages</a></li><li><a href="#m3-topic-2">Interfaces and abstract classes</a></li><li><a href="#m3-topic-3">Exception handling</a></li><li><a href="#m3-topic-4">Design patterns</a></li><li><a href="#m3-topic-5">Packages, classpath and access protection</a></li><li><a href="#m3-topic-6">Interface references and extending interfaces</a></li><li><a href="#m3-topic-7">Exception handling — propagation and nested try</a></li><li><a href="#m3-topic-8">Built-in and custom exceptions</a></li><li><a href="#m3-topic-9">Singleton and Adapter — design reasoning</a></li><li><a href="#m3-topic-10">Important questions (Module 3)</a></li></ol></details><section class="card" id="m3-topic-1"><h3 class="ct"><span class="dot" style="background:#8B5CF6"></span>Packages</h3><p>A <strong>package</strong> groups related classes and interfaces. Advantages: organisation, no name clashes, access protection, reuse. Built-in: <code>java.lang</code> (auto-imported), <code>java.util</code>, <code>java.io</code>, <code>java.sql</code>, <code>javax.swing</code>.</p>
+</ol><label class="done"><input data-done="m2-topic-15" type="checkbox"/> Mark as mastered</label></section>
+<section class="card revision" id="m2-revision"><h3>Last one-minute revision</h3><ul><li>An object has state. A reference points to it. Assignment copies the reference, so two variables can point to the same object.</li><li>A constructor initializes the object. <code>this</code> refers to the current object, and <code>super</code> can call the parent constructor.</li><li>Overloading selects a signature at compile time. Overriding selects the instance method implementation at runtime based on the actual object.</li><li>Java passes arguments by value, including the value of an object reference. Recursion needs a base case and progress toward it.</li><li><code>static</code> belongs to the class. A <code>final</code> variable is assigned once, a final method cannot be overridden, and a final class cannot be extended.</li></ul><p><a href="#revision">Review all four modules</a></p></section></main><main class="pane" id="m3"><div class="mh" style="background:#FBBF24"><h2>Module 3: Packages, exceptions, patterns</h2></div><div class="card study-guide"><p><strong>Exam focus.</strong> Trace a nested exception, compare interfaces with abstract classes, and sketch the roles in Singleton and Adapter.</p><p><a href="#m3-group-4">Exam practice</a> · <a href="#m3-revision">Last one-minute revision</a> · <a href="#revision">All-module revision</a></p></div><details class="tocbox"><summary>Topic index</summary><ul class="toc"><li><a href="#m3-group-1">Packages and interfaces</a><ul><li><a href="#m3-topic-1">Packages</a></li><li><a href="#m3-topic-5">Packages, classpath and access protection</a></li><li><a href="#m3-topic-2">Interfaces and abstract classes</a></li><li><a href="#m3-topic-6">Interface references and extending interfaces</a></li></ul></li><li><a href="#m3-group-2">Exception handling</a><ul><li><a href="#m3-topic-3">Exception handling</a></li><li><a href="#m3-topic-7">Exception handling — propagation and nested try</a></li><li><a href="#m3-topic-8">Built-in and custom exceptions</a></li></ul></li><li><a href="#m3-group-3">Design patterns</a><ul><li><a href="#m3-topic-4">Design patterns</a></li><li><a href="#m3-topic-9">Singleton and Adapter — design reasoning</a></li></ul></li><li><a href="#m3-group-4">Exam practice</a><ul><li><a href="#m3-topic-10">Important questions (Module 3)</a></li></ul></li></ul></details>
+<h3 class="study-group" id="m3-group-1">Packages and interfaces</h3>
+<section class="card" id="m3-topic-1"><h4 class="ct"><span class="dot" style="background:#8B5CF6"></span>Packages</h4><p>A <strong>package</strong> groups related classes and interfaces. Advantages: organisation, no name clashes, access protection, reuse. Built-in: <code>java.lang</code> (auto-imported), <code>java.util</code>, <code>java.io</code>, <code>java.sql</code>, <code>javax.swing</code>.</p>
 <pre><code class="language-java">// mypack/Calc.java
 package mypack;
 public class Calc { public int add(int a, int b) { return a + b; } }
@@ -881,7 +911,15 @@ import mypack.Calc;
 class Test { public static void main(String[] a) { System.out.println(new Calc().add(2, 3)); } }
 </code></pre>
 <p>Compile with <code>javac -d . Calc.java</code>. <code>import java.util.*;</code> does not import sub-packages. <strong>CLASSPATH</strong> tells Java where to find user classes and packages.</p><label class="done"><input data-done="m3-topic-1" type="checkbox"/> Mark as mastered</label></section>
-<section class="card" id="m3-topic-2"><h3 class="ct"><span class="dot" style="background:#F472B6"></span>Interfaces and abstract classes</h3><p>An <strong>interface</strong> defines a contract: ordinary bodyless methods are public abstract, variables are <code>public static final</code>. A class <strong>implements</strong> many interfaces; interfaces can <strong>extend</strong> interfaces. This is how Java achieves multiple inheritance.</p>
+<section class="card" id="m3-topic-5"><h4 class="ct"><span class="dot" style="background:#FBBF24"></span>Packages, classpath and access protection</h4><p><strong>Concept:</strong> A package is a namespace for related types.</p><p><strong>How it works:</strong> Declare package before imports; compile from a source root with javac -d out mypack/Calc.java Test.java, then java -cp out Test. Classpath points to package roots or JARs, not the package folder itself.</p><h4>Worked example</h4><pre><code class="language-java">// mypack/Calc.java
+package mypack;
+public class Calc { public int add(int a,int b){return a+b;} }
+// Test.java (separate file)
+import mypack.Calc;
+class Test {public static void main(String[] args){
+ System.out.println(new Calc().add(2,3));
+}}</code></pre><h4>Expected result</h4><pre><code>5</code></pre><p><strong>Explanation:</strong> Public types and members are accessible across packages; package-private members only within their package; protected also supports qualifying subclass access.</p><p class="trap"><strong>Common mistake:</strong> Wildcard imports do not include subpackages. Import does not copy code.</p><label class="done"><input data-done="m3-topic-5" type="checkbox"/> Mark as mastered</label></section>
+<section class="card" id="m3-topic-2"><h4 class="ct"><span class="dot" style="background:#F472B6"></span>Interfaces and abstract classes</h4><p>An <strong>interface</strong> defines a contract: ordinary bodyless methods are public abstract, variables are <code>public static final</code>. A class <strong>implements</strong> many interfaces; interfaces can <strong>extend</strong> interfaces. This is how Java achieves multiple inheritance.</p>
 <pre><code class="language-java">interface Printable { void print(); }
 interface Scannable { void scan(); }
 class Machine implements Printable, Scannable {
@@ -919,7 +957,16 @@ class Machine implements Printable, Scannable {
 </tr>
 </tbody>
 </table><label class="done"><input data-done="m3-topic-2" type="checkbox"/> Mark as mastered</label></section>
-<section class="card" id="m3-topic-3"><h3 class="ct"><span class="dot" style="background:#FBBF24"></span>Exception handling</h3><p>An <strong>exception</strong> is a run-time event that disrupts normal flow. Hierarchy: <code>Throwable</code> → <code>Error</code> and <code>Exception</code> → <code>RuntimeException</code> (unchecked). <strong>Checked</strong> exceptions (<code>IOException</code>, <code>SQLException</code>) are verified by the compiler; <strong>unchecked</strong> (<code>ArithmeticException</code>, <code>NullPointerException</code>) occur at run time. Keywords: <code>try</code>, <code>catch</code>, <code>finally</code>, <code>throw</code>, <code>throws</code>.</p>
+<section class="card" id="m3-topic-6"><h4 class="ct"><span class="dot" style="background:#FBBF24"></span>Interface references and extending interfaces</h4><p><strong>Concept:</strong> An interface defines behavior that implementing classes promise to supply.</p><p><strong>How it works:</strong> An interface can extend several interfaces; a class can implement several interfaces. An interface reference can refer to any implementing object and dispatch its instance methods.</p><h4>Worked example</h4><pre><code class="language-java">interface A {void show();}
+interface B extends A {void print();}
+class C implements B {
+ public void show(){System.out.println("show");}
+ public void print(){System.out.println("print");}
+ public static void main(String[] args){B b=new C(); b.show(); b.print();}
+}</code></pre><h4>Expected result</h4><pre><code>show
+print</code></pre><p><strong>Explanation:</strong> C must implement both inherited abstract methods. Interface fields are public static final. Java 8 adds default/static methods; Java 9 adds private helper methods.</p><p class="trap"><strong>Common mistake:</strong> Implementation of public interface methods must be public. Abstract classes may hold instance state and constructors; interfaces cannot.</p><label class="done"><input data-done="m3-topic-6" type="checkbox"/> Mark as mastered</label></section>
+<h3 class="study-group" id="m3-group-2">Exception handling</h3>
+<section class="card" id="m3-topic-3"><h4 class="ct"><span class="dot" style="background:#FBBF24"></span>Exception handling</h4><p>An <strong>exception</strong> is a run-time event that disrupts normal flow. Hierarchy: <code>Throwable</code> → <code>Error</code> and <code>Exception</code> → <code>RuntimeException</code> (unchecked). <strong>Checked</strong> exceptions (<code>IOException</code>, <code>SQLException</code>) are verified by the compiler; <strong>unchecked</strong> (<code>ArithmeticException</code>, <code>NullPointerException</code>) occur at run time. Keywords: <code>try</code>, <code>catch</code>, <code>finally</code>, <code>throw</code>, <code>throws</code>.</p>
 <pre><code class="language-java">try { int zero = 0; int r = 10 / zero; }
 catch (ArithmeticException e) { System.out.println("Error: " + e.getMessage()); }
 catch (Exception e) { System.out.println("Other"); }      // general catch last
@@ -933,45 +980,13 @@ static void check(int age) throws NegativeAgeException {
     if (age &lt; 0) throw new NegativeAgeException("Age cannot be negative");
 }
 </code></pre><label class="done"><input data-done="m3-topic-3" type="checkbox"/> Mark as mastered</label></section>
-<section class="card" id="m3-topic-4"><h3 class="ct"><span class="dot" style="background:#34D399"></span>Design patterns</h3><p><strong>Singleton</strong>: only one instance, global access. Private constructor, private static instance, public static <code>getInstance()</code>.</p>
-<pre><code class="language-java">class Singleton {
-    private static Singleton instance;
-    private Singleton() { }
-    public static Singleton getInstance() {
-        if (instance == null) instance = new Singleton();
-        return instance;
-    }
-}
-</code></pre>
-<p><strong>Adapter</strong>: converts one interface into the one a client expects (like a plug adapter).</p>
-<pre><code class="language-java">interface MediaPlayer { void play(String f); }
-class OldPlayer { void playMp3(String f) { System.out.println("Playing " + f); } }
-class PlayerAdapter implements MediaPlayer {
-    OldPlayer old = new OldPlayer();
-    public void play(String f) { old.playMp3(f); }
-}
-</code></pre><label class="done"><input data-done="m3-topic-4" type="checkbox"/> Mark as mastered</label></section>
-
-<section class="card" id="m3-topic-5"><h3 class="ct"><span class="dot" style="background:#FBBF24"></span>Packages, classpath and access protection</h3><p><strong>Concept:</strong> A package is a namespace for related types.</p><p><strong>How it works:</strong> Declare package before imports; compile from a source root with javac -d out mypack/Calc.java Test.java, then java -cp out Test. Classpath points to package roots or JARs, not the package folder itself.</p><h4>Worked example</h4><pre><code class="language-java">// mypack/Calc.java
-package mypack;
-public class Calc { public int add(int a,int b){return a+b;} }
-// Test.java (separate file)
-import mypack.Calc;
-class Test {public static void main(String[] args){
- System.out.println(new Calc().add(2,3));
-}}</code></pre><h4>Expected result</h4><pre><code>5</code></pre><p><strong>Explanation:</strong> Public types and members are accessible across packages; package-private members only within their package; protected also supports qualifying subclass access.</p><p class="trap"><strong>Common mistake:</strong> Wildcard imports do not include subpackages. Import does not copy code.</p><label class="done"><input data-done="m3-topic-5" type="checkbox"/> Mark as mastered</label></section><section class="card" id="m3-topic-6"><h3 class="ct"><span class="dot" style="background:#FBBF24"></span>Interface references and extending interfaces</h3><p><strong>Concept:</strong> An interface defines behavior that implementing classes promise to supply.</p><p><strong>How it works:</strong> An interface can extend several interfaces; a class can implement several interfaces. An interface reference can refer to any implementing object and dispatch its instance methods.</p><h4>Worked example</h4><pre><code class="language-java">interface A {void show();}
-interface B extends A {void print();}
-class C implements B {
- public void show(){System.out.println("show");}
- public void print(){System.out.println("print");}
- public static void main(String[] args){B b=new C(); b.show(); b.print();}
-}</code></pre><h4>Expected result</h4><pre><code>show
-print</code></pre><p><strong>Explanation:</strong> C must implement both inherited abstract methods. Interface fields are public static final. Java 8 adds default/static methods; Java 9 adds private helper methods.</p><p class="trap"><strong>Common mistake:</strong> Implementation of public interface methods must be public. Abstract classes may hold instance state and constructors; interfaces cannot.</p><label class="done"><input data-done="m3-topic-6" type="checkbox"/> Mark as mastered</label></section><section class="card" id="m3-topic-7"><h3 class="ct"><span class="dot" style="background:#FBBF24"></span>Exception handling — propagation and nested try</h3><p><strong>Concept:</strong> An exception is a throwable object that interrupts normal execution. Checked exceptions must be caught or declared; unchecked exceptions are RuntimeException or Error subclasses.</p><p><strong>How it works:</strong> The JVM searches for a compatible handler from the current block outward. A finally block normally runs whether execution succeeds or fails.</p><h4>Worked example</h4><pre><code class="language-java">try {
+<section class="card" id="m3-topic-7"><h4 class="ct"><span class="dot" style="background:#FBBF24"></span>Exception handling — propagation and nested try</h4><p><strong>Concept:</strong> An exception is a throwable object that interrupts normal execution. Checked exceptions must be caught or declared; unchecked exceptions are RuntimeException or Error subclasses.</p><p><strong>How it works:</strong> The JVM searches for a compatible handler from the current block outward. A finally block normally runs whether execution succeeds or fails.</p><h4>Worked example</h4><pre><code class="language-java">try {
  try {int z=0; System.out.println(10/z);}
  catch(NullPointerException e){System.out.println("null");}
 } catch(ArithmeticException e){System.out.println("division");}
 finally {System.out.println("cleanup");}</code></pre><h4>Expected result</h4><pre><code>division
-cleanup</code></pre><p><strong>Explanation:</strong> The inner catch does not match, so the outer handler receives the exception. Order catches from specific to general.</p><p class="trap"><strong>Common mistake:</strong> finally is not guaranteed after JVM termination. Do not confuse checked exceptions with compile-time syntax errors.</p><label class="done"><input data-done="m3-topic-7" type="checkbox"/> Mark as mastered</label></section><section class="card" id="m3-topic-8"><h3 class="ct"><span class="dot" style="background:#FBBF24"></span>Built-in and custom exceptions</h3><p><strong>Concept:</strong> Built-in examples include ArithmeticException, ArrayIndexOutOfBoundsException, NumberFormatException, NullPointerException, IOException and SQLException.</p><p><strong>How it works:</strong> throw transfers control with one exception object; throws declares possible exceptions. Extend Exception for a checked custom exception or RuntimeException for unchecked.</p><h4>Worked example</h4><pre><code class="language-java">class InvalidMark extends Exception {
+cleanup</code></pre><p><strong>Explanation:</strong> The inner catch does not match, so the outer handler receives the exception. Order catches from specific to general.</p><p class="trap"><strong>Common mistake:</strong> finally is not guaranteed after JVM termination. Do not confuse checked exceptions with compile-time syntax errors.</p><label class="done"><input data-done="m3-topic-7" type="checkbox"/> Mark as mastered</label></section>
+<section class="card" id="m3-topic-8"><h4 class="ct"><span class="dot" style="background:#FBBF24"></span>Built-in and custom exceptions</h4><p><strong>Concept:</strong> Built-in examples include ArithmeticException, ArrayIndexOutOfBoundsException, NumberFormatException, NullPointerException, IOException and SQLException.</p><p><strong>How it works:</strong> throw transfers control with one exception object; throws declares possible exceptions. Extend Exception for a checked custom exception or RuntimeException for unchecked.</p><h4>Worked example</h4><pre><code class="language-java">class InvalidMark extends Exception {
  InvalidMark(String message){super(message);}
 }
 class Demo {
@@ -981,19 +996,43 @@ class Demo {
  public static void main(String[] args){
   try {check(110);} catch(InvalidMark e){System.out.println(e.getMessage());}
  }
-}</code></pre><h4>Expected result</h4><pre><code>Invalid mark</code></pre><p><strong>Explanation:</strong> The declaration tells callers to handle or propagate the checked exception.</p><p class="trap"><strong>Common mistake:</strong> Catch only exceptions you can meaningfully handle; avoid empty catch blocks.</p><label class="done"><input data-done="m3-topic-8" type="checkbox"/> Mark as mastered</label></section><section class="card" id="m3-topic-9"><h3 class="ct"><span class="dot" style="background:#FBBF24"></span>Singleton and Adapter — design reasoning</h3><p><strong>Concept:</strong> A design pattern is a reusable design approach, not a fixed library. Singleton controls instance creation; Adapter translates an existing interface into the expected interface.</p><p><strong>How it works:</strong> An eager singleton initializes once through class initialization. An object adapter uses composition to delegate work.</p><h4>Worked example</h4><pre><code class="language-java">class Settings {
+}</code></pre><h4>Expected result</h4><pre><code>Invalid mark</code></pre><p><strong>Explanation:</strong> The declaration tells callers to handle or propagate the checked exception.</p><p class="trap"><strong>Common mistake:</strong> Catch only exceptions you can meaningfully handle; avoid empty catch blocks.</p><label class="done"><input data-done="m3-topic-8" type="checkbox"/> Mark as mastered</label></section>
+<h3 class="study-group" id="m3-group-3">Design patterns</h3>
+<section class="card" id="m3-topic-4"><h4 class="ct"><span class="dot" style="background:#34D399"></span>Design patterns</h4><p><strong>Singleton (creational).</strong> Use it when callers need to share one instance, such as one application settings object. The constructor is private, so callers use <code>getInstance()</code>. Java creates <code>INSTANCE</code> when it initializes the class, and every call returns that same object.</p>
+<pre><code class="language-java">class Singleton {
+    private static final Singleton INSTANCE = new Singleton();
+    private Singleton() { }
+    public static Singleton getInstance() {
+        return INSTANCE;
+    }
+}
+</code></pre>
+<p><strong>Adapter (structural).</strong> Think of a plug adapter: the plug and socket keep their original shapes, and the adapter connects them. Here the client calls <code>MediaPlayer.play()</code>. <code>PlayerAdapter</code> implements that interface and translates the call to <code>OldPlayer.playMp3()</code>.</p><p><code>Client → MediaPlayer.play() → PlayerAdapter → OldPlayer.playMp3()</code></p>
+<pre><code class="language-java">interface MediaPlayer { void play(String f); }
+class OldPlayer { void playMp3(String f) { System.out.println("Playing " + f); } }
+class PlayerAdapter implements MediaPlayer {
+    private final OldPlayer old = new OldPlayer();
+    public void play(String f) { old.playMp3(f); }
+}
+</code></pre><p>Try <code>MediaPlayer player = new PlayerAdapter(); player.play("song.mp3");</code> inside <code>main</code>. It prints <code>Playing song.mp3</code>.</p><label class="done"><input data-done="m3-topic-4" type="checkbox"/> Mark as mastered</label></section>
+<section class="card" id="m3-topic-9"><h4 class="ct"><span class="dot" style="background:#FBBF24"></span>Singleton and Adapter — design reasoning</h4><p><strong>Concept:</strong> A design pattern is a reusable design approach, not a fixed library. Singleton controls instance creation; Adapter translates an existing interface into the expected interface.</p><p><strong>How it works:</strong> An eager singleton initializes once through class initialization. An object adapter uses composition to delegate work.</p><h4>Worked example</h4><pre><code class="language-java">class Settings {
  private static final Settings INSTANCE=new Settings();
  private Settings(){}
  public static Settings getInstance(){return INSTANCE;}
 }
-// Settings.getInstance() == Settings.getInstance()</code></pre><h4>Expected result</h4><pre><code>true</code></pre><p><strong>Explanation:</strong> Singleton participants: private constructor, shared instance, accessor. Adapter participants: client, target interface, adapter and adaptee. The existing player in the preceding example is the adaptee.</p><p class="trap"><strong>Common mistake:</strong> The original lazy singleton example is not thread-safe without synchronization. Singleton can introduce global coupling; Adapter does not change the adaptee interface.</p><label class="done"><input data-done="m3-topic-9" type="checkbox"/> Mark as mastered</label></section><section class="card" id="m3-topic-10"><h3 class="ct"><span class="dot" style="background:#F472B6"></span>Important questions (Module 3)</h3><ol>
+// Settings.getInstance() == Settings.getInstance()</code></pre><h4>Expected result</h4><pre><code>true</code></pre><p><strong>Explanation:</strong> Singleton participants: private constructor, shared instance, accessor. Adapter participants: client, target interface, adapter and adaptee. The existing player in the preceding example is the adaptee.</p><p class="trap"><strong>Common mistake:</strong> A lazy singleton needs a thread-safe initialization strategy if multiple threads can call its accessor. Singleton can introduce global coupling; Adapter does not change the adaptee interface.</p><label class="done"><input data-done="m3-topic-9" type="checkbox"/> Mark as mastered</label></section>
+<h3 class="study-group" id="m3-group-4">Exam practice</h3>
+<section class="card" id="m3-topic-10"><h4 class="ct"><span class="dot" style="background:#F472B6"></span>Important questions (Module 3)</h4><ol>
 <li>Interface vs abstract class; program implementing multiple interfaces.</li>
 <li>Create and use a package; explain <code>import</code> and CLASSPATH.</li>
 <li>try-catch-finally, throw vs throws, user-defined exception program.</li>
 <li>Checked vs unchecked exceptions.</li>
 <li>Singleton and Adapter patterns with code.</li>
 
-</ol><label class="done"><input data-done="m3-topic-10" type="checkbox"/> Mark as mastered</label></section></main><main class="pane" id="m4"><div class="mh" style="background:#34D399"><h2>Module 4: Swing and JDBC</h2></div><details class="tocbox"><summary>Topic index</summary><ol class="toc"><li><a href="#m4-topic-1">SOLID principles</a></li><li><a href="#m4-topic-2">AWT vs Swing</a></li><li><a href="#m4-topic-3">Event handling: delegation event model</a></li><li><a href="#m4-topic-4">JDBC</a></li><li><a href="#m4-topic-5">SOLID — five principles with examples</a></li><li><a href="#m4-topic-6">Swing fundamentals, components and containers</a></li><li><a href="#m4-topic-7">Layout managers — choosing an arrangement</a></li><li><a href="#m4-topic-8">Delegation event model — complete flow</a></li><li><a href="#m4-topic-9">JDBC architecture, driver types and components</a></li><li><a href="#m4-topic-10">SQL and CRUD — project practice</a></li><li><a href="#m4-topic-11">Important questions (Module 4)</a></li></ol></details><section class="card" id="m4-topic-1"><h3 class="ct"><span class="dot" style="background:#8B5CF6"></span>SOLID principles</h3><table>
+</ol><label class="done"><input data-done="m3-topic-10" type="checkbox"/> Mark as mastered</label></section>
+<section class="card revision" id="m3-revision"><h3>Last one-minute revision</h3><ul><li>A package groups related types. An <code>import</code> lets you use a short type name. The classpath tells Java where to find classes.</li><li>An interface describes a contract. An abstract class can also share instance state and constructors.</li><li>Checked exceptions must be caught or declared. Put specific catches before general ones. <code>throw</code> raises an exception, <code>throws</code> declares it, and <code>finally</code> handles cleanup.</li><li>Singleton gives callers one shared instance. Remember <code>private</code> constructor, stored instance and <code>getInstance()</code>.</li><li>Adapter implements the interface the client expects and delegates to an existing object with a different interface.</li></ul><p><a href="#revision">Review all four modules</a></p></section></main><main class="pane" id="m4"><div class="mh" style="background:#34D399"><h2>Module 4: Swing and JDBC</h2></div><div class="card study-guide"><p><strong>Exam focus.</strong> Draw the event flow, choose a layout for a form, and write the JDBC steps for a parameterized query.</p><p><a href="#m4-group-5">Exam practice</a> · <a href="#m4-revision">Last one-minute revision</a> · <a href="#revision">All-module revision</a></p></div><details class="tocbox"><summary>Topic index</summary><ul class="toc"><li><a href="#m4-group-1">SOLID principles</a><ul><li><a href="#m4-topic-1">SOLID principles</a></li><li><a href="#m4-topic-5">SOLID — five principles with examples</a></li></ul></li><li><a href="#m4-group-2">Swing and layouts</a><ul><li><a href="#m4-topic-2">AWT vs Swing</a></li><li><a href="#m4-topic-6">Swing fundamentals, components and containers</a></li><li><a href="#m4-topic-7">Layout managers — choosing an arrangement</a></li></ul></li><li><a href="#m4-group-3">Event handling</a><ul><li><a href="#m4-topic-3">Event handling: delegation event model</a></li><li><a href="#m4-topic-8">Delegation event model — complete flow</a></li></ul></li><li><a href="#m4-group-4">Database access</a><ul><li><a href="#m4-topic-4">JDBC</a></li><li><a href="#m4-topic-9">JDBC architecture, driver types and components</a></li><li><a href="#m4-topic-10">SQL and CRUD — project practice</a></li></ul></li><li><a href="#m4-group-5">Exam practice</a><ul><li><a href="#m4-topic-11">Important questions (Module 4)</a></li></ul></li></ul></details>
+<h3 class="study-group" id="m4-group-1">SOLID principles</h3>
+<section class="card" id="m4-topic-1"><h4 class="ct"><span class="dot" style="background:#8B5CF6"></span>SOLID principles</h4><table>
 <thead>
 <tr>
 <th>Letter</th>
@@ -1028,9 +1067,38 @@ class Demo {
 <td>Depend on abstractions, not concrete classes</td>
 </tr>
 </tbody>
-</table><label class="done"><input data-done="m4-topic-1" type="checkbox"/> Mark as mastered</label></section><section class="card" id="m4-topic-2"><h3 class="ct"><span class="dot" style="background:#8B5CF6"></span>AWT vs Swing</h3><p><strong>Swing</strong> (<code>javax.swing</code>) is built on AWT with lightweight, pure-Java components and a pluggable look-and-feel, based on <strong>MVC</strong> (Model = data, View = display, Controller = input handling).</p><table><tr><th>AWT</th><th>Swing</th></tr><tr><td>Heavyweight (OS peers)</td><td>Lightweight (pure Java)</td></tr><tr><td>Platform-dependent look</td><td>Configurable look-and-feel</td></tr><tr><td><code>java.awt</code>, <code>Button</code></td><td><code>javax.swing</code>, <code>JButton</code></td></tr><tr><td>Few components</td><td>Tables, trees, tabbed panes</td><td></td></tr></table>
+</table><label class="done"><input data-done="m4-topic-1" type="checkbox"/> Mark as mastered</label></section>
+<section class="card" id="m4-topic-5"><h4 class="ct"><span class="dot" style="background:#34D399"></span>SOLID — five principles with examples</h4><p><strong>Concept:</strong> SOLID improves maintainability by separating responsibilities and reducing coupling.</p><p><strong>How it works:</strong> SRP: separate invoice calculation from printing. OCP: add a new Shape implementation rather than editing every area calculation. LSP: a subtype must honor the parent contract. ISP: split Printable and Scannable so clients need not implement unused operations. DIP: high-level code depends on an interface rather than a concrete implementation.</p><h4>Worked example</h4><pre><code class="language-java">interface Store {void save(String text);}
+class MemoryStore implements Store {
+ public void save(String text){System.out.println(text);}
+}
+class Report {
+ private final Store store;
+ Report(Store store){this.store=store;}
+ void publish(){store.save("Report");}
+}</code></pre><h4>Expected result</h4><pre><code>new Report(new MemoryStore()).publish() prints Report</code></pre><p><strong>Explanation:</strong> Report depends on Store, so another implementation can be supplied without editing Report.</p><p class="trap"><strong>Common mistake:</strong> DIP is a design principle; dependency injection is one technique to implement it.</p><label class="done"><input data-done="m4-topic-5" type="checkbox"/> Mark as mastered</label></section>
+<h3 class="study-group" id="m4-group-2">Swing and layouts</h3>
+<section class="card" id="m4-topic-2"><h4 class="ct"><span class="dot" style="background:#8B5CF6"></span>AWT vs Swing</h4><p><strong>Swing</strong> (<code>javax.swing</code>) is built on AWT with lightweight, pure-Java components and a pluggable look-and-feel, based on <strong>MVC</strong> (Model = data, View = display, Controller = input handling).</p><table><tr><th>AWT</th><th>Swing</th></tr><tr><td>Heavyweight (OS peers)</td><td>Lightweight (pure Java)</td></tr><tr><td>Platform-dependent look</td><td>Configurable look-and-feel</td></tr><tr><td><code>java.awt</code>, <code>Button</code></td><td><code>javax.swing</code>, <code>JButton</code></td></tr><tr><td>Few components</td><td>Tables, trees, tabbed panes</td><td></td></tr></table>
 <p><strong>Containers</strong> hold components (<code>JFrame</code>, <code>JPanel</code>). <strong>Layout managers</strong>: <code>FlowLayout</code> (default for panels), <code>BorderLayout</code> (default for frames), <code>GridLayout</code>, <code>CardLayout</code>, <code>GridBagLayout</code>. <strong>Controls</strong>: <code>JLabel</code>, <code>JTextField</code>, <code>JButton</code>, <code>JCheckBox</code>, <code>JRadioButton</code>, <code>JComboBox</code>, <code>JList</code>.</p><label class="done"><input data-done="m4-topic-2" type="checkbox"/> Mark as mastered</label></section>
-<section class="card" id="m4-topic-3"><h3 class="ct"><span class="dot" style="background:#F472B6"></span>Event handling: delegation event model</h3><p>The <strong>event source</strong> (a button) creates an <strong>event object</strong> and delegates handling to registered <strong>listeners</strong>. Steps: implement the listener interface, register with <code>addXxxListener()</code>, write the handler.</p><table><tr><th>Source</th><th>Event</th><th>Listener (method)</th></tr><tr><td>JButton</td><td>ActionEvent</td><td>ActionListener (<code>actionPerformed</code>)</td></tr><tr><td>Mouse</td><td>MouseEvent</td><td>MouseListener (<code>mouseClicked</code>)</td></tr><tr><td>Keyboard</td><td>KeyEvent</td><td>KeyListener (<code>keyPressed</code>)</td></tr><tr><td>JCheckBox</td><td>ItemEvent</td><td>ItemListener (<code>itemStateChanged</code>)</td></tr><tr><td>Window</td><td>WindowEvent</td><td>WindowListener (<code>windowClosing</code>)</td><td></td></tr></table>
+<section class="card" id="m4-topic-6"><h4 class="ct"><span class="dot" style="background:#34D399"></span>Swing fundamentals, components and containers</h4><p><strong>Concept:</strong> AWT supplies foundational GUI and event classes; Swing builds on AWT and provides richer mostly lightweight widgets.</p><p><strong>How it works:</strong> JFrame is a top-level window; JPanel groups controls; JLabel displays text; JTextField accepts one line; JButton triggers an action. JCheckBox supports independent choices; JRadioButton with ButtonGroup supports exclusive selection. Swing uses separable models, inspired by MVC.</p><h4>Worked example</h4><pre><code class="language-java">import javax.swing.*;
+import java.awt.*;
+class Demo {
+ public static void main(String[] args){
+  SwingUtilities.invokeLater(() -&gt; {
+   JFrame f=new JFrame("Form");
+   f.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+   JPanel p=new JPanel(new FlowLayout());
+   p.add(new JLabel("Name")); p.add(new JTextField(12));
+   p.add(new JButton("Submit")); f.add(p);
+   f.pack(); f.setVisible(true);
+  });
+ }
+}</code></pre><h4>Expected result</h4><pre><code>Window with label, text field and button</code></pre><p><strong>Explanation:</strong> javax.swing provides widgets, java.awt layouts, java.awt.event listeners, javax.swing.event additional Swing events. GUI creation occurs on the event dispatch thread.</p><p class="trap"><strong>Common mistake:</strong> Top-level Swing windows are heavyweight; not every Swing component is lightweight.</p><label class="done"><input data-done="m4-topic-6" type="checkbox"/> Mark as mastered</label></section>
+<section class="card" id="m4-topic-7"><h4 class="ct"><span class="dot" style="background:#34D399"></span>Layout managers — choosing an arrangement</h4><p><strong>Concept:</strong> A layout manager controls component size and position automatically.</p><p><strong>How it works:</strong> FlowLayout places components in rows; BorderLayout uses NORTH/SOUTH/EAST/WEST/CENTER; GridLayout uses equal cells; CardLayout switches between panels; GridBagLayout supports flexible constraints.</p><h4>Worked example</h4><pre><code class="language-java">JPanel p=new JPanel(new java.awt.GridLayout(2,2));
+p.add(new JLabel("Name")); p.add(new JTextField(10));
+p.add(new JLabel("Age")); p.add(new JTextField(10));</code></pre><h4>Expected result</h4><pre><code>Two rows and two equal-width columns</code></pre><p><strong>Explanation:</strong> The manager recalculates layout when the container resizes. pack() uses preferred sizes.</p><p class="trap"><strong>Common mistake:</strong> Avoid null layout for responsive interfaces; BorderLayout has one component per region unless you group them in a panel.</p><label class="done"><input data-done="m4-topic-7" type="checkbox"/> Mark as mastered</label></section>
+<h3 class="study-group" id="m4-group-3">Event handling</h3>
+<section class="card" id="m4-topic-3"><h4 class="ct"><span class="dot" style="background:#F472B6"></span>Event handling: delegation event model</h4><p>The <strong>event source</strong> (a button) creates an <strong>event object</strong> and delegates handling to registered <strong>listeners</strong>. Steps: implement the listener interface, register with <code>addXxxListener()</code>, write the handler.</p><table><tr><th>Source</th><th>Event</th><th>Listener (method)</th></tr><tr><td>JButton</td><td>ActionEvent</td><td>ActionListener (<code>actionPerformed</code>)</td></tr><tr><td>Mouse</td><td>MouseEvent</td><td>MouseListener (<code>mouseClicked</code>)</td></tr><tr><td>Keyboard</td><td>KeyEvent</td><td>KeyListener (<code>keyPressed</code>)</td></tr><tr><td>JCheckBox</td><td>ItemEvent</td><td>ItemListener (<code>itemStateChanged</code>)</td></tr><tr><td>Window</td><td>WindowEvent</td><td>WindowListener (<code>windowClosing</code>)</td><td></td></tr></table>
 <pre><code class="language-java">import javax.swing.*;
 import java.awt.event.*;
 public class Demo {
@@ -1050,7 +1118,15 @@ public class Demo {
     }
 }
 </code></pre><label class="done"><input data-done="m4-topic-3" type="checkbox"/> Mark as mastered</label></section>
-<section class="card" id="m4-topic-4"><h3 class="ct"><span class="dot" style="background:#FBBF24"></span>JDBC</h3><p><strong>JDBC</strong> is the <code>java.sql</code> API for connecting Java to relational databases. Flow: application → JDBC API → <code>DriverManager</code> → driver → database. Driver types: 1 JDBC-ODBC bridge, 2 Native-API, 3 Network-protocol, 4 Thin (pure Java, most used).</p>
+<section class="card" id="m4-topic-8"><h4 class="ct"><span class="dot" style="background:#34D399"></span>Delegation event model — complete flow</h4><p><strong>Concept:</strong> An event source generates an event object and notifies registered listeners.</p><p><strong>How it works:</strong> The source stores listener registrations. When the user acts, the event dispatch thread invokes the callback. ActionListener handles button actions; ItemListener handles selection; MouseListener handles mouse actions; KeyListener handles keys; WindowListener handles window events.</p><h4>Worked example</h4><pre><code class="language-java">JButton button=new JButton("Add");
+JTextField input=new JTextField("5",8);
+JLabel result=new JLabel();
+button.addActionListener(e -&gt; {
+ try {result.setText("Result: "+(Integer.parseInt(input.getText())+1));}
+ catch(NumberFormatException ex){result.setText("Enter an integer");}
+});</code></pre><h4>Expected result</h4><pre><code>Click with 5 → Result: 6</code></pre><p><strong>Explanation:</strong> The event object e identifies the source; registration connects the callback. MouseAdapter and WindowAdapter allow overriding only needed methods.</p><p class="trap"><strong>Common mistake:</strong> Long-running database work should not block the event dispatch thread. A listener must be registered to receive events.</p><label class="done"><input data-done="m4-topic-8" type="checkbox"/> Mark as mastered</label></section>
+<h3 class="study-group" id="m4-group-4">Database access</h3>
+<section class="card" id="m4-topic-4"><h4 class="ct"><span class="dot" style="background:#FBBF24"></span>JDBC</h4><p><strong>JDBC</strong> is the <code>java.sql</code> API for connecting Java to relational databases. Flow: application → JDBC API → <code>DriverManager</code> → driver → database. Driver types: 1 JDBC-ODBC bridge, 2 Native-API, 3 Network-protocol, 4 Thin (pure Java, most used).</p>
 <p><strong>Seven steps:</strong> import <code>java.sql.*</code>; load the driver; get a <code>Connection</code>; create a <code>Statement</code>; execute (<code>executeQuery</code> for SELECT, <code>executeUpdate</code> for INSERT/UPDATE/DELETE); process the <code>ResultSet</code>; close the connection.</p>
 <pre><code class="language-java">import java.sql.*;
 public class JdbcDemo {
@@ -1069,57 +1145,31 @@ public class JdbcDemo {
 }
 </code></pre>
 <p>CRUD: Create = INSERT, Read = SELECT, Update = UPDATE ... WHERE, Delete = DELETE ... WHERE. <code>PreparedStatement</code> (<code>VALUES(?,?)</code>) can improve repeated execution and prevents injection through bound values.</p><label class="done"><input data-done="m4-topic-4" type="checkbox"/> Mark as mastered</label></section>
-<section class="card" id="m4-topic-5"><h3 class="ct"><span class="dot" style="background:#34D399"></span>SOLID — five principles with examples</h3><p><strong>Concept:</strong> SOLID improves maintainability by separating responsibilities and reducing coupling.</p><p><strong>How it works:</strong> SRP: separate invoice calculation from printing. OCP: add a new Shape implementation rather than editing every area calculation. LSP: a subtype must honor the parent contract. ISP: split Printable and Scannable so clients need not implement unused operations. DIP: high-level code depends on an interface rather than a concrete implementation.</p><h4>Worked example</h4><pre><code class="language-java">interface Store {void save(String text);}
-class MemoryStore implements Store {
- public void save(String text){System.out.println(text);}
-}
-class Report {
- private final Store store;
- Report(Store store){this.store=store;}
- void publish(){store.save("Report");}
-}</code></pre><h4>Expected result</h4><pre><code>new Report(new MemoryStore()).publish() prints Report</code></pre><p><strong>Explanation:</strong> Report depends on Store, so another implementation can be supplied without editing Report.</p><p class="trap"><strong>Common mistake:</strong> DIP is a design principle; dependency injection is one technique to implement it.</p><label class="done"><input data-done="m4-topic-5" type="checkbox"/> Mark as mastered</label></section><section class="card" id="m4-topic-6"><h3 class="ct"><span class="dot" style="background:#34D399"></span>Swing fundamentals, components and containers</h3><p><strong>Concept:</strong> AWT supplies foundational GUI and event classes; Swing builds on AWT and provides richer mostly lightweight widgets.</p><p><strong>How it works:</strong> JFrame is a top-level window; JPanel groups controls; JLabel displays text; JTextField accepts one line; JButton triggers an action. JCheckBox supports independent choices; JRadioButton with ButtonGroup supports exclusive selection. Swing uses separable models, inspired by MVC.</p><h4>Worked example</h4><pre><code class="language-java">import javax.swing.*;
-import java.awt.*;
-class Demo {
- public static void main(String[] args){
-  SwingUtilities.invokeLater(() -&gt; {
-   JFrame f=new JFrame("Form");
-   f.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
-   JPanel p=new JPanel(new FlowLayout());
-   p.add(new JLabel("Name")); p.add(new JTextField(12));
-   p.add(new JButton("Submit")); f.add(p);
-   f.pack(); f.setVisible(true);
-  });
- }
-}</code></pre><h4>Expected result</h4><pre><code>Window with label, text field and button</code></pre><p><strong>Explanation:</strong> javax.swing provides widgets, java.awt layouts, java.awt.event listeners, javax.swing.event additional Swing events. GUI creation occurs on the event dispatch thread.</p><p class="trap"><strong>Common mistake:</strong> Top-level Swing windows are heavyweight; not every Swing component is lightweight.</p><label class="done"><input data-done="m4-topic-6" type="checkbox"/> Mark as mastered</label></section><section class="card" id="m4-topic-7"><h3 class="ct"><span class="dot" style="background:#34D399"></span>Layout managers — choosing an arrangement</h3><p><strong>Concept:</strong> A layout manager controls component size and position automatically.</p><p><strong>How it works:</strong> FlowLayout places components in rows; BorderLayout uses NORTH/SOUTH/EAST/WEST/CENTER; GridLayout uses equal cells; CardLayout switches between panels; GridBagLayout supports flexible constraints.</p><h4>Worked example</h4><pre><code class="language-java">JPanel p=new JPanel(new java.awt.GridLayout(2,2));
-p.add(new JLabel("Name")); p.add(new JTextField(10));
-p.add(new JLabel("Age")); p.add(new JTextField(10));</code></pre><h4>Expected result</h4><pre><code>Two rows and two equal-width columns</code></pre><p><strong>Explanation:</strong> The manager recalculates layout when the container resizes. pack() uses preferred sizes.</p><p class="trap"><strong>Common mistake:</strong> Avoid null layout for responsive interfaces; BorderLayout has one component per region unless you group them in a panel.</p><label class="done"><input data-done="m4-topic-7" type="checkbox"/> Mark as mastered</label></section><section class="card" id="m4-topic-8"><h3 class="ct"><span class="dot" style="background:#34D399"></span>Delegation event model — complete flow</h3><p><strong>Concept:</strong> An event source generates an event object and notifies registered listeners.</p><p><strong>How it works:</strong> The source stores listener registrations. When the user acts, the event dispatch thread invokes the callback. ActionListener handles button actions; ItemListener handles selection; MouseListener handles mouse actions; KeyListener handles keys; WindowListener handles window events.</p><h4>Worked example</h4><pre><code class="language-java">JButton button=new JButton("Add");
-JTextField input=new JTextField("5",8);
-JLabel result=new JLabel();
-button.addActionListener(e -&gt; {
- try {result.setText("Result: "+(Integer.parseInt(input.getText())+1));}
- catch(NumberFormatException ex){result.setText("Enter an integer");}
-});</code></pre><h4>Expected result</h4><pre><code>Click with 5 → Result: 6</code></pre><p><strong>Explanation:</strong> The event object e identifies the source; registration connects the callback. MouseAdapter and WindowAdapter allow overriding only needed methods.</p><p class="trap"><strong>Common mistake:</strong> Long-running database work should not block the event dispatch thread. A listener must be registered to receive events.</p><label class="done"><input data-done="m4-topic-8" type="checkbox"/> Mark as mastered</label></section><section class="card" id="m4-topic-9"><h3 class="ct"><span class="dot" style="background:#34D399"></span>JDBC architecture, driver types and components</h3><p><strong>Concept:</strong> JDBC is a standard Java API for database access. A driver translates JDBC operations into database-specific communication.</p><p><strong>How it works:</strong> Type 1 uses an ODBC bridge (legacy); type 2 uses native libraries; type 3 uses middleware; type 4 speaks the database protocol directly. DriverManager or DataSource obtains connections. Connection represents a session; Statement executes SQL; PreparedStatement binds parameters; ResultSet exposes rows; SQLException reports database failures.</p><h4>Worked example</h4><pre><code class="language-java">// Requires a JDBC driver and configured database.
+<section class="card" id="m4-topic-9"><h4 class="ct"><span class="dot" style="background:#34D399"></span>JDBC architecture, driver types and components</h4><p><strong>Concept:</strong> JDBC is a standard Java API for database access. A driver translates JDBC operations into database-specific communication.</p><p><strong>How it works:</strong> Type 1 uses an ODBC bridge (legacy); type 2 uses native libraries; type 3 uses middleware; type 4 speaks the database protocol directly. DriverManager or DataSource obtains connections. Connection represents a session; Statement executes SQL; PreparedStatement binds parameters; ResultSet exposes rows; SQLException reports database failures.</p><h4>Worked example</h4><pre><code class="language-java">// Requires a JDBC driver and configured database.
 try (java.sql.Connection c=java.sql.DriverManager.getConnection(url,user,password);
      java.sql.PreparedStatement p=c.prepareStatement("SELECT name FROM student WHERE id=?")){
  p.setInt(1,1);
  try(java.sql.ResultSet r=p.executeQuery()){
   while(r.next()) System.out.println(r.getString("name"));
  }
-}</code></pre><h4>Expected result</h4><pre><code>Names of matching rows, if any</code></pre><p><strong>Explanation:</strong> ResultSet starts before the first row; next() advances and returns false at the end. JDBC parameter indices start at 1. Modern drivers usually auto-register.</p><p class="trap"><strong>Common mistake:</strong> Use configured credentials, not real passwords in hosted HTML. This snippet requires url, user and password variables and SQLException handling in its enclosing method.</p><label class="done"><input data-done="m4-topic-9" type="checkbox"/> Mark as mastered</label></section><section class="card" id="m4-topic-10"><h3 class="ct"><span class="dot" style="background:#34D399"></span>SQL and CRUD — project practice</h3><p><strong>Concept:</strong> CRUD means Create, Read, Update and Delete records. SQL fundamentals are marked for projects only in the syllabus.</p><p><strong>How it works:</strong> CREATE TABLE defines schema; INSERT adds rows; SELECT reads; UPDATE changes; DELETE removes. WHERE limits affected rows. executeUpdate returns affected row count; executeQuery returns a ResultSet.</p><h4>Worked example</h4><pre><code class="language-java">CREATE TABLE student (id INT PRIMARY KEY, name VARCHAR(30));
+}</code></pre><h4>Expected result</h4><pre><code>Names of matching rows, if any</code></pre><p><strong>Explanation:</strong> ResultSet starts before the first row; next() advances and returns false at the end. JDBC parameter indices start at 1. Modern drivers usually auto-register.</p><p class="trap"><strong>Common mistake:</strong> Use configured credentials, not real passwords in hosted HTML. This snippet requires url, user and password variables and SQLException handling in its enclosing method.</p><label class="done"><input data-done="m4-topic-9" type="checkbox"/> Mark as mastered</label></section>
+<section class="card" id="m4-topic-10"><h4 class="ct"><span class="dot" style="background:#34D399"></span>SQL and CRUD — project practice</h4><p><strong>Concept:</strong> CRUD means Create, Read, Update and Delete records. SQL fundamentals are marked for projects only in the syllabus.</p><p><strong>How it works:</strong> CREATE TABLE defines schema; INSERT adds rows; SELECT reads; UPDATE changes; DELETE removes. WHERE limits affected rows. executeUpdate returns affected row count; executeQuery returns a ResultSet.</p><h4>Worked example</h4><pre><code class="language-java">CREATE TABLE student (id INT PRIMARY KEY, name VARCHAR(30));
 INSERT INTO student VALUES (1, 'Anu');
 SELECT * FROM student WHERE id=1;
 UPDATE student SET name='Asha' WHERE id=1;
-DELETE FROM student WHERE id=1;</code></pre><h4>Expected result</h4><pre><code>SELECT returns (1, Anu) before update/delete.</code></pre><p><strong>Explanation:</strong> For JDBC use PreparedStatement with ? placeholders for values. For related updates, setAutoCommit(false), commit on success and rollback on failure. Close resources with try-with-resources.</p><p class="trap"><strong>Common mistake:</strong> UPDATE or DELETE without WHERE may affect every row. SQL syntax can vary by database.</p><label class="done"><input data-done="m4-topic-10" type="checkbox"/> Mark as mastered</label></section><section class="card" id="m4-topic-11"><h3 class="ct"><span class="dot" style="background:#34D399"></span>Important questions (Module 4)</h3><ol>
+DELETE FROM student WHERE id=1;</code></pre><h4>Expected result</h4><pre><code>SELECT returns (1, Anu) before update/delete.</code></pre><p><strong>Explanation:</strong> For JDBC use PreparedStatement with ? placeholders for values. For related updates, setAutoCommit(false), commit on success and rollback on failure. Close resources with try-with-resources.</p><p class="trap"><strong>Common mistake:</strong> UPDATE or DELETE without WHERE may affect every row. SQL syntax can vary by database.</p><label class="done"><input data-done="m4-topic-10" type="checkbox"/> Mark as mastered</label></section>
+<h3 class="study-group" id="m4-group-5">Exam practice</h3>
+<section class="card" id="m4-topic-11"><h4 class="ct"><span class="dot" style="background:#34D399"></span>Important questions (Module 4)</h4><ol>
 <li>Differentiate AWT and Swing; explain MVC.</li>
 <li>Explain the delegation event model with an example.</li>
 <li>Swing program: button that writes text into a text field.</li>
 <li>List the layout managers with examples.</li>
 <li>Explain JDBC architecture, driver types and the seven steps.</li>
 <li>JDBC program to create, insert and display records.</li>
-</ol><label class="done"><input data-done="m4-topic-11" type="checkbox"/> Mark as mastered</label></section></main></div>
-<footer>Based on the supplied KTU PBCST304 syllabus and study notes. Expanded explanations and original examples; practice questions are not verified past papers. Java snippets may require an enclosing class or method. SQL/JDBC examples require a configured database.</footer>
+</ol><label class="done"><input data-done="m4-topic-11" type="checkbox"/> Mark as mastered</label></section>
+<section class="card revision" id="m4-revision"><h3>Last one-minute revision</h3><ul><li>Expand SOLID: Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation and Dependency Inversion.</li><li>MVC splits application state, presentation and input handling. <code>JFrame</code> is a window, and <code>JPanel</code> groups components.</li><li>Recall three layouts: FlowLayout arranges in sequence, BorderLayout uses five regions, and GridLayout makes equal-sized cells.</li><li>Trace a click: button → <code>ActionEvent</code> → registered <code>ActionListener</code> → <code>actionPerformed</code>.</li><li>JDBC: get a connection, prepare SQL, bind values, execute and close resources. Use <code>executeQuery()</code> for SELECT and <code>executeUpdate()</code> for INSERT, UPDATE or DELETE.</li></ul><p><a href="#revision">Review all four modules</a></p></section></main><main class="pane" id="revision"><div class="mh"><h2>All-module quick revision</h2></div><section class="card revision" aria-label="One-minute review of all four modules"><h3>Module 1 · Java and OOP basics</h3><p><code>javac → bytecode → JVM</code>. Array length is fixed, Vector can grow, and String is immutable. Recall the four OOP pillars. <a href="#m1-revision">Module 1 recap</a></p><h3>Module 2 · Core OOP in Java</h3><p>Overloading is resolved at compile time and overridden instance methods dispatch at runtime. The superclass constructor runs before the subclass constructor body. <a href="#m2-revision">Module 2 recap</a></p><h3>Module 3 · Packages, exceptions and patterns</h3><p>Checked exceptions are caught or declared. Singleton shares one instance. Adapter translates a call to an existing implementation. <a href="#m3-revision">Module 3 recap</a></p><h3>Module 4 · Swing and JDBC</h3><p>Trace source → event → listener. For SQL, connect → prepare and bind → execute → read results if any → close. <a href="#m4-revision">Module 4 recap</a></p></section></main></div><footer>Based on the supplied KTU PBCST304 syllabus and study notes. Expanded explanations and original examples; practice questions are not verified past papers. Java snippets may require an enclosing class or method. SQL/JDBC examples require a configured database.</footer>
 <script>const ps=[...document.querySelectorAll('.pane')],bs=[...document.querySelectorAll('.pill[data-p]')],q=document.getElementById('search');
-function show(hash){let id=/^m[1-4]/.test(hash)?hash.slice(0,2):'m1';ps.forEach(p=>p.classList.toggle('on',p.id===id));bs.forEach(b=>{b.classList.toggle('on',b.dataset.p===id);b.setAttribute('aria-pressed',String(b.dataset.p===id))});q.value='';filter();if(hash!==id&&document.getElementById(hash))requestAnimationFrame(()=>document.getElementById(hash).scrollIntoView());}
+function show(hash){let id=hash==='revision'?'revision':/^m[1-4](?:-|$)/.test(hash)?hash.slice(0,2):'m1';ps.forEach(p=>p.classList.toggle('on',p.id===id));bs.forEach(b=>{b.classList.toggle('on',b.dataset.p===id);b.setAttribute('aria-pressed',String(b.dataset.p===id))});q.value='';q.disabled=id==='revision';filter();if(hash!==id&&document.getElementById(hash))requestAnimationFrame(()=>document.getElementById(hash).scrollIntoView());}
 function filter(){document.querySelectorAll('.pane.on section').forEach(c=>c.hidden=!c.textContent.toLowerCase().includes(q.value.toLowerCase()));}q.addEventListener('input',filter);
 bs.forEach(b=>b.onclick=()=>{location.hash=b.dataset.p;show(b.dataset.p);document.querySelector('nav').scrollIntoView()});addEventListener('hashchange',()=>show(location.hash.slice(1)));show(location.hash.slice(1));
 const checks=[...document.querySelectorAll('[data-done]')];function progress(){document.getElementById('progress').textContent=checks.filter(c=>c.checked).length+' / '+checks.length+' topics mastered';}checks.forEach(c=>{try{c.checked=localStorage.getItem('oop-'+c.dataset.done)==='1'}catch(e){}c.onchange=()=>{try{localStorage.setItem('oop-'+c.dataset.done,c.checked?'1':'0')}catch(e){}progress()}});progress();
